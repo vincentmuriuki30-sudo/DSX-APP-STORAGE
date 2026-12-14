@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "reviews": [
+    {
+      "id": "ddbc71d3-7b31-4bef-85e3-51861bcd5657",
+      "packageId": "com.dsxdevelopers.getdriver",
+      "guestId": "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944",
+      "author": "Guest user",
+      "rating": 5,
+      "text": "Very nice app",
+      "createdAt": "2026-12-14T18:28:32.004Z",
+      "updatedAt": "2026-12-14T18:28:32.004Z",
+      "reports": 0,
+      "hidden": false
+    }
+  ]
+}
