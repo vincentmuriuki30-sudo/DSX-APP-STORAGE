@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "source": "Apps & Mods Collection",
+  "apps": [
+    {
+      "id": "com.dsxdevelopers.getdriver",
+      "name": "Get Driver",
+      "appName": "Get Driver",
+      "category": "Apps",
+      "description": "",
+      "packageId": "com.dsxdevelopers.getdriver",
+      "version": "1.1.2",
+      "versionName": "1.1.2",
+      "versionCode": 10102,
+      "appType": "third_party",
+      "developer": "",
+      "modCreator": "",
+      "iconUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/download/dsx-com.dsxdevelopers.getdriver-v10102/com.dsxdevelopers.getdriver-10102.png",
+      "downloadUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/download/dsx-com.dsxdevelopers.getdriver-v10102/com.dsxdevelopers.getdriver-1.1.2-10102.apk",
+      "githubReleaseUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/tag/dsx-com.dsxdevelopers.getdriver-v10102",
+      "githubAssetUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/download/dsx-com.dsxdevelopers.getdriver-v10102/com.dsxdevelopers.getdriver-1.1.2-10102.apk",
+      "apkFileName": "com.dsxdevelopers.getdriver-1.1.2-10102.apk",
+      "apkSizeBytes": 10291327,
+      "published": true,
+      "status": "published",
+      "releaseCount": 1,
+      "releases": [
+        {
+          "versionName": "1.1.2",
+          "versionCode": 10102,
+          "downloadUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/download/dsx-com.dsxdevelopers.getdriver-v10102/com.dsxdevelopers.getdriver-1.1.2-10102.apk",
+          "githubReleaseUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/tag/dsx-com.dsxdevelopers.getdriver-v10102",
+          "assetName": "com.dsxdevelopers.getdriver-1.1.2-10102.apk"
+        }
+      ]
+    }
+  ]
+}
