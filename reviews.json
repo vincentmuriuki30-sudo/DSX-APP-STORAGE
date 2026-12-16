@@ -11,7 +11,10 @@
       "createdAt": "2026-12-14T18:28:32.004Z",
       "updatedAt": "2026-12-14T18:28:32.004Z",
       "reports": 0,
-      "hidden": false
+      "hidden": false,
+      "likedBy": [
+        "b1a0b5ee7b11654e17b0ab0465f63b560b559460f9296cd02e11cf5da1b4569c"
+      ]
     }
   ]
 }
