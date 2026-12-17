@@ -32,7 +32,9 @@
           "githubReleaseUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/tag/dsx-com.dsxdevelopers.getdriver-v10102",
           "assetName": "com.dsxdevelopers.getdriver-1.1.2-10102.apk"
         }
-      ]
+      ],
+      "updatePolicy": "manual",
+      "updateSource": null
     }
   ]
 }
