@@ -12,7 +12,7 @@
       "version": "1.1.2",
       "versionName": "1.1.2",
       "versionCode": 10102,
-      "appType": "third_party",
+      "appType": "dsx_original",
       "developer": "",
       "modCreator": "",
       "iconUrl": "https://github.com/vincentmuriuki30-sudo/DSX-APP-STORAGE/releases/download/dsx-com.dsxdevelopers.getdriver-v10102/com.dsxdevelopers.getdriver-10102.png",
@@ -34,7 +34,8 @@
         }
       ],
       "updatePolicy": "manual",
-      "updateSource": null
+      "updateSource": null,
+      "ownerManaged": true
     }
   ]
 }
