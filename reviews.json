@@ -44,7 +44,10 @@
       "updatedAt": "2026-12-18T15:04:56.947Z",
       "reports": 0,
       "hidden": false,
-      "publicProfileId": "guest-dsx-001"
+      "publicProfileId": "guest-dsx-001",
+      "likedBy": [
+        "35f575149e4498dbef3abf26b910a8881a6262fbc6ad7a62a47df9039844bb01"
+      ]
     }
   ],
   "identityDirectory": {
