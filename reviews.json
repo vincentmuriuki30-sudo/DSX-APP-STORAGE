@@ -14,33 +14,63 @@
       "hidden": false,
       "likedBy": [
         "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
-      ]
+      ],
+      "publicProfileId": "member-b1a0b5ee7b11",
+      "avatarUrl": "/avatars/3d-male.svg"
     },
     {
       "id": "82c50628-8824-42cb-a446-b032f33f8a69",
       "packageId": "com.dsxdevelopers.getdriver",
       "guestId": "35f575149e4498dbef3abf26b910a8881a6262fbc6ad7a62a47df9039844bb01",
       "author": "Nnbh",
-      "avatarUrl": "/avatars/creator.svg",
+      "avatarUrl": "/avatars/3d-male.svg",
       "rating": 4,
       "text": "Nice app",
       "createdAt": "2026-12-17T16:20:30.620Z",
       "updatedAt": "2026-12-18T15:01:45.103Z",
       "reports": 0,
-      "hidden": false
+      "hidden": false,
+      "publicProfileId": "member-35f575149e44"
     },
     {
       "id": "c4e88739-2db2-430f-ae61-0ef85890df42",
       "packageId": "com.dsxdevelopers.getdriver",
       "guestId": "ad0ac87f5e0bad866e108b59d71f0b5a4756c43d7d8bf936f5b69a7bac468bd0",
       "author": "Guest DSX-5A69",
-      "avatarUrl": "",
+      "avatarUrl": "/avatars/3d-male.svg",
       "rating": 4,
       "text": "Yyy",
       "createdAt": "2026-12-18T15:04:56.947Z",
       "updatedAt": "2026-12-18T15:04:56.947Z",
       "reports": 0,
-      "hidden": false
+      "hidden": false,
+      "publicProfileId": "guest-dsx-001"
     }
-  ]
+  ],
+  "identityDirectory": {
+    "b1a0b5ee7b11654e17b0ab0465f63b560b559460f9296cd02e11cf5da1b4569c": "member-b1a0b5ee7b11",
+    "35f575149e4498dbef3abf26b910a8881a6262fbc6ad7a62a47df9039844bb01": "member-35f575149e44",
+    "ad0ac87f5e0bad866e108b59d71f0b5a4756c43d7d8bf936f5b69a7bac468bd0": "guest-dsx-001"
+  },
+  "publicProfiles": {
+    "member-b1a0b5ee7b11": {
+      "displayName": "DSX",
+      "avatarUrl": "/avatars/3d-male.svg",
+      "role": "",
+      "username": ""
+    },
+    "member-35f575149e44": {
+      "displayName": "Nnbh",
+      "avatarUrl": "/avatars/3d-male.svg",
+      "role": "",
+      "username": ""
+    },
+    "guest-dsx-001": {
+      "displayName": "Guest DSX-5A69",
+      "avatarUrl": "/avatars/3d-male.svg",
+      "role": "",
+      "username": ""
+    }
+  },
+  "nextGuestNumber": 2
 }
