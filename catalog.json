@@ -120,8 +120,8 @@
       "createdBy": "oAp3BnAuMreJGcxhfsiq7SEyZgB2",
       "submittedByEmail": "vincentmuriuki30@gmail.com",
       "updateSource": {
-        "type": "app_dashboard",
-        "url": "https://appdashboard.app/app/com.storymatrix.drama",
+        "type": "aptoide_page",
+        "url": "https://dramabox.en.aptoide.com/app",
         "packageId": "com.storymatrix.drama"
       }
     }
