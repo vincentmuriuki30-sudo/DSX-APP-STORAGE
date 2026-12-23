@@ -29,7 +29,7 @@ jobs:
             );
             const refs = await github.paginate(
               github.rest.git.listMatchingRefs,
-              { owner: context.repo.owner, repo: context.repo.repo, ref: "refs/tags/" }
+              { owner: context.repo.owner, repo: context.repo.repo, ref: "tags/" }
             );
 
             core.summary.addHeading("DSX-APP-STORAGE reset");
