@@ -48,12 +48,30 @@
       "likedBy": [
         "35f575149e4498dbef3abf26b910a8881a6262fbc6ad7a62a47df9039844bb01"
       ]
+    },
+    {
+      "id": "b9df8e53-dd4a-4c93-97ec-8b213b165c3e",
+      "packageId": "com.imagemender.dsxdevelopers",
+      "guestId": "faf32250923af0966e18275a74fc33bd20c2297dfbc2f308ba81cfa02433b66c",
+      "publicProfileId": "guest-dsx-002",
+      "author": "Guest DSX-002",
+      "avatarUrl": "/avatars/3d-male.svg",
+      "role": "",
+      "username": "",
+      "rating": 4,
+      "text": "",
+      "createdAt": "2026-12-24T10:13:23.904Z",
+      "updatedAt": "2026-12-24T10:13:23.904Z",
+      "reports": 0,
+      "hidden": false,
+      "replies": []
     }
   ],
   "identityDirectory": {
     "b1a0b5ee7b11654e17b0ab0465f63b560b559460f9296cd02e11cf5da1b4569c": "member-b1a0b5ee7b11",
     "35f575149e4498dbef3abf26b910a8881a6262fbc6ad7a62a47df9039844bb01": "member-35f575149e44",
-    "ad0ac87f5e0bad866e108b59d71f0b5a4756c43d7d8bf936f5b69a7bac468bd0": "guest-dsx-001"
+    "ad0ac87f5e0bad866e108b59d71f0b5a4756c43d7d8bf936f5b69a7bac468bd0": "guest-dsx-001",
+    "faf32250923af0966e18275a74fc33bd20c2297dfbc2f308ba81cfa02433b66c": "guest-dsx-002"
   },
   "publicProfiles": {
     "member-b1a0b5ee7b11": {
@@ -73,9 +91,15 @@
       "avatarUrl": "/avatars/3d-male.svg",
       "role": "",
       "username": ""
+    },
+    "guest-dsx-002": {
+      "displayName": "Guest DSX-002",
+      "avatarUrl": "/avatars/3d-male.svg",
+      "role": "",
+      "username": ""
     }
   },
-  "nextGuestNumber": 2,
+  "nextGuestNumber": 3,
   "appViews": {
     "com.dsxdevelopers.getdriver": {
       "count": 7,
