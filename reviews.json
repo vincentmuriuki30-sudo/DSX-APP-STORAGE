@@ -16,14 +16,14 @@
         "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
       ],
       "publicProfileId": "member-b1a0b5ee7b11",
-      "avatarUrl": "/avatars/3d-male.svg"
+      "avatarUrl": "/avatars/dsx-male.webp"
     },
     {
       "id": "82c50628-8824-42cb-a446-b032f33f8a69",
       "packageId": "com.dsxdevelopers.getdriver",
       "guestId": "35f575149e4498dbef3abf26b910a8881a6262fbc6ad7a62a47df9039844bb01",
       "author": "Nnbh",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "rating": 4,
       "text": "Nice app",
       "createdAt": "2026-12-17T16:20:30.620Z",
@@ -37,7 +37,7 @@
       "packageId": "com.dsxdevelopers.getdriver",
       "guestId": "ad0ac87f5e0bad866e108b59d71f0b5a4756c43d7d8bf936f5b69a7bac468bd0",
       "author": "Guest DSX-001",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "rating": 4,
       "text": "Yyy",
       "createdAt": "2026-12-18T15:04:56.947Z",
@@ -55,7 +55,7 @@
       "guestId": "faf32250923af0966e18275a74fc33bd20c2297dfbc2f308ba81cfa02433b66c",
       "publicProfileId": "guest-dsx-002",
       "author": "Guest DSX-002",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "role": "",
       "username": "",
       "rating": 4,
@@ -76,25 +76,25 @@
   "publicProfiles": {
     "member-b1a0b5ee7b11": {
       "displayName": "DSX",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "role": "",
       "username": ""
     },
     "member-35f575149e44": {
       "displayName": "Nnbh",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "role": "",
       "username": ""
     },
     "guest-dsx-001": {
       "displayName": "Guest DSX-001",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "role": "",
       "username": ""
     },
     "guest-dsx-002": {
       "displayName": "Guest DSX-002",
-      "avatarUrl": "/avatars/3d-male.svg",
+      "avatarUrl": "/avatars/dsx-male.webp",
       "role": "",
       "username": ""
     }
