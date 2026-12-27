@@ -137,11 +137,12 @@
       "updatedAt": "2026-12-27T21:54:04.999Z"
     },
     "com.canva.editor--third-party": {
-      "count": 1,
+      "count": 2,
       "visitors": [
-        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
+        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944",
+        "b0121ea966d7a32528d27cdcf15af3f29f58a5e4400756c610b637a76b1f78b6"
       ],
-      "updatedAt": "2026-12-27T21:57:06.786Z"
+      "updatedAt": "2026-12-27T21:57:08.463Z"
     }
   }
 }
