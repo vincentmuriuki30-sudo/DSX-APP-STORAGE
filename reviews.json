@@ -163,11 +163,12 @@
       "updatedAt": "2026-12-27T23:19:08.413Z"
     },
     "com.duolingo--third-party": {
-      "count": 1,
+      "count": 2,
       "visitors": [
-        "4c5c7c1c4c303e2c53ab7774c481e546e9fdcebf051f2f58c5542a7552b3de21"
+        "4c5c7c1c4c303e2c53ab7774c481e546e9fdcebf051f2f58c5542a7552b3de21",
+        "ad9ce6c1042db04459659d47db6206d54198b906b7372398d3b589b56fbdc709"
       ],
-      "updatedAt": "2026-12-27T23:21:05.253Z"
+      "updatedAt": "2026-12-27T23:21:06.467Z"
     }
   }
 }
