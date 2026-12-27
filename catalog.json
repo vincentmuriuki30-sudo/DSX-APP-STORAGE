@@ -939,11 +939,12 @@
         "Avatar",
         "Creative"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.dts.freefireth--third-party",
@@ -982,11 +983,12 @@
         "Action",
         "Multiplayer"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.tencent.ig--third-party",
@@ -1025,11 +1027,12 @@
         "Shooter",
         "Multiplayer"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.king.candycrushsaga--third-party",
@@ -1068,11 +1071,12 @@
         "Match three",
         "Casual"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.supercell.clashofclans--third-party",
@@ -1111,11 +1115,12 @@
         "Base building",
         "Clan battles"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.activision.callofduty.shooter--third-party",
@@ -1154,11 +1159,12 @@
         "Action",
         "Multiplayer"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.kitkagames.fallbuddies--third-party",
@@ -1197,11 +1203,12 @@
         "Multiplayer",
         "Obstacle course"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.imangi.templerun2--third-party",
@@ -1240,11 +1247,12 @@
         "Arcade",
         "Adventure"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.miniclip.eightballpool--third-party",
@@ -1283,11 +1291,12 @@
         "Pool",
         "Multiplayer"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.supercell.brawlstars--third-party",
@@ -1326,11 +1335,12 @@
         "Multiplayer",
         "Arena"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.innersloth.spacemafia--third-party",
@@ -1369,11 +1379,12 @@
         "Social deduction",
         "Multiplayer"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.rovio.baba--third-party",
@@ -1412,11 +1423,12 @@
         "Physics",
         "Casual"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.firsttouchgames.dls7--third-party",
@@ -1455,11 +1467,12 @@
         "Sports",
         "Career"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.ea.gp.fifamobile--third-party",
@@ -1498,11 +1511,12 @@
         "Sports",
         "Multiplayer"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "us.zoom.videomeetings--third-party",
@@ -1541,11 +1555,12 @@
         "Meetings",
         "Chat"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.netflix.mediaclient--third-party",
@@ -1584,11 +1599,12 @@
         "Movies",
         "TV shows"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.duolingo--third-party",
@@ -1627,11 +1643,12 @@
         "Languages",
         "Learning"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.microsoft.office.officehubrow--third-party",
@@ -1670,11 +1687,12 @@
         "Productivity",
         "Writing"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.mojang.minecraftpe--third-party",
@@ -1713,11 +1731,12 @@
         "Building",
         "Survival"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     },
     {
       "id": "com.playrix.township--third-party",
@@ -1756,11 +1775,12 @@
         "City building",
         "Puzzle"
       ],
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "updatedAt": "2026-12-28T00:00:00.000Z",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "createdAt": "2026-12-28T23:07:41.020Z",
+      "updatedAt": "2026-12-28T23:07:41.020Z",
+      "publishedAt": "2026-12-28T23:07:41.020Z",
       "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadStatus": "awaiting-dsx-apk",
+      "featured": true
     }
   ],
   "display": {
