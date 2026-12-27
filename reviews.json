@@ -122,11 +122,12 @@
       "updatedAt": "2026-12-22T19:58:30.442Z"
     },
     "com.whatsapp--third-party": {
-      "count": 1,
+      "count": 2,
       "visitors": [
-        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
+        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944",
+        "c97b05f1350cd66c373a63beabdf400aad997e85a3c63a7508db9ac32c18e5b7"
       ],
-      "updatedAt": "2026-12-27T21:51:34.692Z"
+      "updatedAt": "2026-12-27T23:05:33.604Z"
     },
     "com.google.android.youtube--third-party": {
       "count": 2,
