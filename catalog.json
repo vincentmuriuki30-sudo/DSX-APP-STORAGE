@@ -1,11 +1,58 @@
 {
   "schemaVersion": 2,
   "source": "Apps & Mods Collection",
-  "apps": [],
+  "apps": [
+    {
+      "id": "com.imagemender.dsxdevelopers--dsx-original",
+      "listingId": "com.imagemender.dsxdevelopers--dsx-original",
+      "packageId": "com.imagemender.dsxdevelopers",
+      "name": "Image Mender",
+      "appName": "Image Mender",
+      "category": "Photography",
+      "description": "Edit images and create PDFs on your Android device. Exported images and PDFs automatically include the ImageMender watermark.",
+      "developer": "DSX Developers",
+      "developerWebsite": "https://dsxapps.pages.dev",
+      "privacyPolicyUrl": "https://dsxapps.pages.dev/imagemender-privacy/",
+      "version": "1.0.8",
+      "versionName": "1.0.8",
+      "versionCode": 9,
+      "appType": "dsx_original",
+      "ownerManaged": true,
+      "downloadMode": "hosted",
+      "downloadSource": "hosted",
+      "downloadUrl": "https://github.com/vincentmuriuki30-sudo/DSX-BUILD-CONTROLLER/releases/download/imagemender-v1.0.8/ImageMender-1.0.8.apk",
+      "githubReleaseUrl": "https://github.com/vincentmuriuki30-sudo/DSX-BUILD-CONTROLLER/releases/tag/imagemender-v1.0.8",
+      "githubAssetUrl": "https://github.com/vincentmuriuki30-sudo/DSX-BUILD-CONTROLLER/releases/download/imagemender-v1.0.8/ImageMender-1.0.8.apk",
+      "apkFileName": "ImageMender-1.0.8.apk",
+      "apkSizeBytes": 101110716,
+      "appSizeText": "96.4 MB",
+      "apkSha256": "0be0567bba9591684009b957ad4bdbcb9441b7f550e4f5f0377772d5a0ee0d4d",
+      "updateNotes": "Restores automatic ImageMender watermarks on every image and PDF export. Removes all advertising SDKs, ad prompts and ad-gated export options. Keeps the DSX Update Center checker.",
+      "releases": [
+        {
+          "versionName": "1.0.8",
+          "versionCode": 9,
+          "downloadUrl": "https://github.com/vincentmuriuki30-sudo/DSX-BUILD-CONTROLLER/releases/download/imagemender-v1.0.8/ImageMender-1.0.8.apk",
+          "githubReleaseUrl": "https://github.com/vincentmuriuki30-sudo/DSX-BUILD-CONTROLLER/releases/tag/imagemender-v1.0.8",
+          "assetName": "ImageMender-1.0.8.apk",
+          "sha256": "0be0567bba9591684009b957ad4bdbcb9441b7f550e4f5f0377772d5a0ee0d4d",
+          "apkSizeBytes": 101110716,
+          "updateNotes": "Restores automatic ImageMender watermarks on every image and PDF export. Removes all advertising SDKs, ad prompts and ad-gated export options. Keeps the DSX Update Center checker.",
+          "createdAt": "2026-12-27T19:20:00.000Z"
+        }
+      ],
+      "releaseCount": 1,
+      "published": true,
+      "status": "published",
+      "createdAt": "2026-12-27T19:20:00.000Z",
+      "updatedAt": "2026-12-27T19:20:00.000Z",
+      "publishedAt": "2026-12-27T19:20:00.000Z"
+    }
+  ],
   "display": {
     "sort": "auto",
-    "updatedAt": "2026-12-23T09:19:22.926Z",
-    "updatedBy": "DSX Storage reset"
+    "updatedAt": "2026-12-27T19:20:00.000Z",
+    "updatedBy": "DSX Vault Publisher"
   },
   "archivedApps": []
 }
