@@ -58,10 +58,10 @@
       "description": "Connect with friends and communities, share photos and videos, follow creators, discover Marketplace listings and keep up with updates in your feed.",
       "developer": "Meta Platforms, Inc.",
       "developerWebsite": "https://about.meta.com/technologies/facebook/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.facebook.katana",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.facebook.katana?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/12KEJDhgk6oyE1VgmfCuFzFrQripZ_endElbvEhU1rZawQgV3RI-v3II8fDslI1sdC_WKBkmtxS3jxuIihk33Q=w240-h480",
       "screenshots": [
@@ -90,8 +90,10 @@
       "createdAt": "2026-12-28T00:00:01.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.facebook.katana?version=latest",
+      "apkFileName": "com.facebook.katana.apk"
     },
     {
       "id": "com.instagram.android--third-party",
@@ -103,10 +105,10 @@
       "description": "Share photos, Stories and Reels, message friends, explore creators and discover content tailored to your interests.",
       "developer": "Instagram",
       "developerWebsite": "https://about.instagram.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.instagram.android",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.instagram.android?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q=w240-h480",
       "screenshots": [
@@ -135,8 +137,10 @@
       "createdAt": "2026-12-28T00:00:02.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.instagram.android?version=latest",
+      "apkFileName": "com.instagram.android.apk"
     },
     {
       "id": "org.telegram.messenger--third-party",
@@ -194,10 +198,10 @@
       "description": "Message and call friends, share photos and videos, create group conversations and connect with people on Messenger and Facebook.",
       "developer": "Meta Platforms, Inc.",
       "developerWebsite": "https://www.messenger.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.facebook.orca",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.facebook.orca?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/cuRpiGqvAMkcbAOibD-AKCBagAunUkspQUWC_jVZF2Hob_ODdmkefnZeqkofW1idFQHhgZgnLIjsqT-2v7JKBw=w240-h480",
       "screenshots": [
@@ -226,8 +230,10 @@
       "createdAt": "2026-12-28T00:00:04.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.facebook.orca?version=latest",
+      "apkFileName": "com.facebook.orca.apk"
     },
     {
       "id": "com.snapchat.android--third-party",
@@ -239,10 +245,10 @@
       "description": "Share moments with friends through photo and video Snaps, Stories, chat, video calls, creative lenses and filters.",
       "developer": "Snap Inc",
       "developerWebsite": "https://www.snap.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.snapchat.android",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.snapchat.android?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphatba67TG6R9zz09NhNZYaAV7jg38VqeYBg6Rnp0LpyVzr27DgoU3Sdle99_8Od_g6hxRkO9bvW5PkzPjeWKU6Gh6CaOGL1=w240-h480",
       "screenshots": [
@@ -271,8 +277,10 @@
       "createdAt": "2026-12-28T00:00:05.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.snapchat.android?version=latest",
+      "apkFileName": "com.snapchat.android.apk"
     },
     {
       "id": "com.android.chrome--third-party",
@@ -284,10 +292,10 @@
       "description": "Browse the web with Google Chrome. Sync bookmarks and passwords, search quickly, use Google services and browse across devices.",
       "developer": "Google LLC",
       "developerWebsite": "https://www.google.com/chrome/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.android.chrome",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.android.chrome?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=w240-h480",
       "screenshots": [
@@ -316,8 +324,10 @@
       "createdAt": "2026-12-28T00:00:06.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.android.chrome?version=latest",
+      "apkFileName": "com.android.chrome.apk"
     },
     {
       "id": "com.google.android.gm--third-party",
@@ -329,10 +339,10 @@
       "description": "Manage email with Gmail. Organize messages, use spam protection, search your inbox, attach files and manage multiple accounts.",
       "developer": "Google LLC",
       "developerWebsite": "https://workspace.google.com/products/gmail/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.google.android.gm",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.gm?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/c6KD_8-GvnGRJA4lRQ4y5YnUa3-LOeYAS7ubw1jWyB9bmr6Kj6zzRvh2A5WBB-Vd3e6zhElmhDv07fCJx2Fc=w240-h480",
       "screenshots": [
@@ -361,8 +371,10 @@
       "createdAt": "2026-12-28T00:00:07.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.gm?version=latest",
+      "apkFileName": "com.google.android.gm.apk"
     },
     {
       "id": "com.google.android.apps.maps--third-party",
@@ -374,10 +386,10 @@
       "description": "Find places, explore local businesses, get directions and navigate with live traffic and public transport information.",
       "developer": "Google LLC",
       "developerWebsite": "https://maps.google.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.google.android.apps.maps",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.apps.maps?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/B8pdO_2K5nBsF0g1h6dKwV_jQFLP-XombGDEQGtJT-mw1EUKCKJpa9lBGCF4rP_MwCsozSXyvI3z19g9R3J4=w240-h480",
       "screenshots": [
@@ -406,8 +418,10 @@
       "createdAt": "2026-12-28T00:00:08.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.maps?version=latest",
+      "apkFileName": "com.google.android.apps.maps.apk"
     },
     {
       "id": "com.spotify.music--third-party",
@@ -419,10 +433,10 @@
       "description": "Listen to music, discover artists, build playlists and enjoy podcasts and audiobooks. Free listening includes ads and optional paid plans.",
       "developer": "Spotify AB",
       "developerWebsite": "https://www.spotify.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.spotify.music",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.spotify.music?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=w240-h480",
       "screenshots": [
@@ -451,8 +465,10 @@
       "createdAt": "2026-12-28T00:00:09.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.spotify.music?version=latest",
+      "apkFileName": "com.spotify.music.apk"
     },
     {
       "id": "com.lemon.lvoverseas--third-party",
@@ -464,10 +480,10 @@
       "description": "Edit videos with templates, effects, transitions, captions, audio tools and creative editing features for social content.",
       "developer": "Bytedance Pte. Ltd.",
       "developerWebsite": "https://www.capcut.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.lemon.lvoverseas",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.lemon.lvoverseas?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/M78HyakHaxKrjoeqYx41E9DXfVYYtx67nvc7Ks4G4zFQeaAJdGCi8gzzGSrHIwlrmnJS6zD9S4fAXqdEwfuHQAQ=w240-h480",
       "screenshots": [
@@ -496,8 +512,10 @@
       "createdAt": "2026-12-28T00:00:10.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.lemon.lvoverseas?version=latest",
+      "apkFileName": "com.lemon.lvoverseas.apk"
     },
     {
       "id": "com.canva.editor--third-party",
@@ -509,10 +527,10 @@
       "description": "Create designs, presentations, posters, social posts and videos with templates, photo tools and collaborative design features.",
       "developer": "Canva",
       "developerWebsite": "https://www.canva.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.canva.editor",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.canva.editor?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbK9YCboEnSg5GLjbIdhos77XyxlHQlf2zzVaAUnchFH97nlmffciKS3MwmFTVjnsvLS8h1RkVg-hmAQO8wb0itYFHrzlE=w240-h480",
       "screenshots": [
@@ -541,8 +559,10 @@
       "createdAt": "2026-12-28T00:00:11.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.canva.editor?version=latest",
+      "apkFileName": "com.canva.editor.apk"
     },
     {
       "id": "com.openai.chatgpt--third-party",
@@ -554,10 +574,10 @@
       "description": "An AI assistant for writing, learning, brainstorming, summarizing, coding, asking questions and working with images and voice.",
       "developer": "OpenAI",
       "developerWebsite": "https://openai.com/chatgpt/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.openai.chatgpt",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.openai.chatgpt?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4=w240-h480",
       "screenshots": [
@@ -586,8 +606,10 @@
       "createdAt": "2026-12-28T00:00:12.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.openai.chatgpt?version=latest",
+      "apkFileName": "com.openai.chatgpt.apk"
     },
     {
       "id": "com.truecaller--third-party",
@@ -599,10 +621,10 @@
       "description": "Identify callers, help screen unwanted calls and messages, and manage communication with caller identification and spam protection tools.",
       "developer": "Truecaller",
       "developerWebsite": "https://www.truecaller.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.truecaller",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.truecaller?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg=w240-h480",
       "screenshots": [
@@ -630,8 +652,10 @@
       "createdAt": "2026-12-28T00:00:13.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.truecaller?version=latest",
+      "apkFileName": "com.truecaller.apk"
     },
     {
       "id": "com.google.android.apps.photos--third-party",
@@ -643,10 +667,10 @@
       "description": "Back up, organize, search, edit and share photos and videos, with cloud storage and smart photo discovery features.",
       "developer": "Google LLC",
       "developerWebsite": "https://photos.google.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.google.android.apps.photos",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.apps.photos?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q=w240-h480",
       "screenshots": [
@@ -675,8 +699,10 @@
       "createdAt": "2026-12-28T00:00:14.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.photos?version=latest",
+      "apkFileName": "com.google.android.apps.photos.apk"
     },
     {
       "id": "com.google.android.apps.docs--third-party",
@@ -688,10 +714,10 @@
       "description": "Store, organize, access and share files securely, and collaborate on documents from your phone or computer.",
       "developer": "Google LLC",
       "developerWebsite": "https://www.google.com/drive/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.google.android.apps.docs",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.apps.docs?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/chc-Fx3Qi3BisTZw1aOteYK_XkMHUiXKRbX2Hc8shyFI8pYt7DcyUPzVwLGJKIeKCKDD6nFVhEtUrIaEyzcnmA=w240-h480",
       "screenshots": [
@@ -720,8 +746,10 @@
       "createdAt": "2026-12-28T00:00:15.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.docs?version=latest",
+      "apkFileName": "com.google.android.apps.docs.apk"
     },
     {
       "id": "com.discord--third-party",
@@ -733,10 +761,10 @@
       "description": "Join communities, chat in text channels, talk in voice rooms, share media and connect with friends and gaming groups.",
       "developer": "Discord Inc.",
       "developerWebsite": "https://discord.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.discord",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.discord?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP=w240-h480",
       "screenshots": [
@@ -765,8 +793,10 @@
       "createdAt": "2026-12-28T00:00:16.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.discord?version=latest",
+      "apkFileName": "com.discord.apk"
     },
     {
       "id": "com.pinterest--third-party",
@@ -778,10 +808,10 @@
       "description": "Discover ideas and inspiration, save Pins to boards and explore recipes, style, design, projects and creative interests.",
       "developer": "Pinterest",
       "developerWebsite": "https://www.pinterest.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.pinterest",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.pinterest?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/VExMwhu9Fe5kz72YnPWP6mHrNA5WfgZ-PJMnBnQmXFpLncTAOaaHtK4b8w7b2xxGxtqycDatYslVyNSLucl9QA=w240-h480",
       "screenshots": [
@@ -810,8 +840,10 @@
       "createdAt": "2026-12-28T00:00:17.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.pinterest?version=latest",
+      "apkFileName": "com.pinterest.apk"
     },
     {
       "id": "com.google.android.youtube--third-party",
@@ -823,10 +855,10 @@
       "description": "Watch videos, follow channels, explore trending topics, stream live content and create or upload videos from your phone.",
       "developer": "Google LLC",
       "developerWebsite": "https://www.youtube.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.google.android.youtube",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.youtube?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWok=w240-h480",
       "screenshots": [
@@ -855,8 +887,10 @@
       "createdAt": "2026-12-28T00:00:20.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.youtube?version=latest",
+      "apkFileName": "com.google.android.youtube.apk"
     },
     {
       "id": "com.zhiliaoapp.musically--third-party",
@@ -868,10 +902,10 @@
       "description": "Discover short videos, follow creators, watch LIVE streams and create clips with built-in editing tools, effects and sounds.",
       "developer": "TikTok Pte. Ltd.",
       "developerWebsite": "https://www.tiktok.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.zhiliaoapp.musically",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.zhiliaoapp.musically?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg=w240-h480",
       "screenshots": [
@@ -900,8 +934,10 @@
       "createdAt": "2026-12-28T00:00:20.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.zhiliaoapp.musically?version=latest",
+      "apkFileName": "com.zhiliaoapp.musically.apk"
     },
     {
       "id": "com.roblox.client--third-party",
@@ -913,10 +949,10 @@
       "description": "Roblox is an online platform where you can explore millions of player-created experiences, play with friends, customize your avatar and create your own worlds.",
       "developer": "Roblox Corporation",
       "developerWebsite": "https://www.roblox.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.roblox.client",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.roblox.client?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE=w240-h480",
       "screenshots": [
@@ -944,9 +980,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.roblox.client?version=latest",
+      "apkFileName": "com.roblox.client.apk"
     },
     {
       "id": "com.dts.freefireth--third-party",
@@ -958,10 +996,10 @@
       "description": "A fast-paced battle royale shooter where players compete to survive, collect gear and be the last squad standing.",
       "developer": "GARENA INTERNATIONAL I",
       "developerWebsite": "https://ff.garena.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.dts.freefireth",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.dts.freefireth?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphahcYvDOj9TY2n_OwP0ghMcPHDcOiya9n_yZAhusS4JmV60NpgnRx7omoGLwODEObmeX7WX2lsFvhIDBE-1bPysttMqviE=w240-h480",
       "screenshots": [
@@ -988,9 +1026,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.dts.freefireth?version=latest",
+      "apkFileName": "com.dts.freefireth.apk"
     },
     {
       "id": "com.tencent.ig--third-party",
@@ -1002,10 +1042,10 @@
       "description": "A mobile battle royale game featuring large maps, team play, multiple modes and competitive survival matches.",
       "developer": "Level Infinite",
       "developerWebsite": "https://www.pubgmobile.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.tencent.ig",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.tencent.ig?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/Se7jR6A5R0Mk9ClaIguf46yi2K3k32JsqKb3gAtrktIh3JwnFfxrQRmG9GLvdMpbxbMrReUOxzDkStxGxNo-5Q=w240-h480",
       "screenshots": [
@@ -1032,9 +1072,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.tencent.ig?version=latest",
+      "apkFileName": "com.tencent.ig.apk"
     },
     {
       "id": "com.king.candycrushsaga--third-party",
@@ -1046,10 +1088,10 @@
       "description": "A colorful match-three puzzle game with thousands of levels, special candies, boosters and daily challenges.",
       "developer": "King",
       "developerWebsite": "https://www.king.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.king.candycrushsaga",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.king.candycrushsaga?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/JvMhIxuwArVmcMReJQB8PIEB1MIQNMGf9j5i914JtkBrHrA55K-nMUIVlYCa7SXAdHtzLtsycEo6NpXeHFxLwvI=w240-h480",
       "screenshots": [
@@ -1076,9 +1118,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.king.candycrushsaga?version=latest",
+      "apkFileName": "com.king.candycrushsaga.apk"
     },
     {
       "id": "com.supercell.clashofclans--third-party",
@@ -1090,10 +1134,10 @@
       "description": "Build and defend a village, train troops, join a clan and battle other players in a strategy game.",
       "developer": "Supercell",
       "developerWebsite": "https://supercell.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.supercell.clashofclans",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.supercell.clashofclans?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/sFmWfYbYp_2ea7VRMTnwd3gjIBrPGXHj_d_ab1_k1q1p2OMk4riGMF1vqxdhONOtTYOt_BVpk7a4AYcKU68LNGQ=w240-h480",
       "screenshots": [
@@ -1120,9 +1164,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.supercell.clashofclans?version=latest",
+      "apkFileName": "com.supercell.clashofclans.apk"
     },
     {
       "id": "com.activision.callofduty.shooter--third-party",
@@ -1134,10 +1180,10 @@
       "description": "A mobile first-person shooter with multiplayer battles, competitive modes and a battle royale experience.",
       "developer": "Activision Publishing, Inc.",
       "developerWebsite": "https://www.callofduty.com/mobile",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.activision.callofduty.shooter",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.activision.callofduty.shooter?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/cKXlbU72_2wSXdjcD_zPWED3EVaaOQVqqHgiA9JoRQMprYen49arNUMTngcRc9UWLnv-ANT9gyQBDQpvAn61lg=w240-h480",
       "screenshots": [
@@ -1164,9 +1210,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.activision.callofduty.shooter?version=latest",
+      "apkFileName": "com.activision.callofduty.shooter.apk"
     },
     {
       "id": "com.kitkagames.fallbuddies--third-party",
@@ -1178,10 +1226,10 @@
       "description": "A multiplayer party knockout game with obstacle courses, chaotic races and rounds for up to 32 players.",
       "developer": "Scopely",
       "developerWebsite": "https://www.stumbleguys.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.kitkagames.fallbuddies",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.kitkagames.fallbuddies?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/NW7_ezBVEWM3ovtvz57SrSNJw-n9C78cV8PSz2sjhp5eCmtBAawQ3CE3VR3Da9hESb8QQ1hhz2wEFg71y1rG=w240-h480",
       "screenshots": [
@@ -1208,9 +1256,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.kitkagames.fallbuddies?version=latest",
+      "apkFileName": "com.kitkagames.fallbuddies.apk"
     },
     {
       "id": "com.imangi.templerun2--third-party",
@@ -1222,10 +1272,10 @@
       "description": "Run, jump, slide and turn through dangerous paths while escaping monsters and collecting coins.",
       "developer": "Imangi Studios",
       "developerWebsite": "https://www.imangistudios.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.imangi.templerun2",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.imangi.templerun2?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/48yHWnGUQ5S8qgQ13CAtp0EOuPN23443EM7K_NG0HiX_icUINAbUPLJoVOuGSTy9zTIPIDJ9shcSVPhe-VHmCE0=w240-h480",
       "screenshots": [
@@ -1252,9 +1302,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.imangi.templerun2?version=latest",
+      "apkFileName": "com.imangi.templerun2.apk"
     },
     {
       "id": "com.miniclip.eightballpool--third-party",
@@ -1266,10 +1318,10 @@
       "description": "Play classic 8-ball pool matches, challenge friends and compete in online multiplayer tournaments.",
       "developer": "Miniclip.com",
       "developerWebsite": "https://www.miniclip.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.miniclip.eightballpool",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.miniclip.eightballpool?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/F2_Kbn1-vQePDh_Y0qNCDhkmpEK5qdEyPwcJqwXho54ZVG4w6Szt32VHsyPzeVLPR2kfYI62-hGmNpQoDxS-wQ=w240-h480",
       "screenshots": [
@@ -1296,9 +1348,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.miniclip.eightballpool?version=latest",
+      "apkFileName": "com.miniclip.eightballpool.apk"
     },
     {
       "id": "com.supercell.brawlstars--third-party",
@@ -1310,10 +1364,10 @@
       "description": "Fast multiplayer battles with a roster of unique brawlers, different game modes and team competitions.",
       "developer": "Supercell",
       "developerWebsite": "https://supercell.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.supercell.brawlstars",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.supercell.brawlstars?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/QNLPDSxg6A4xz5pRQW30Fec-Q9JtyBe_oNIZ84ssgmaX-06nKgoKu9qbwq1ug1jwdqSD17eZ8P_Oz_IshakH5g=w240-h480",
       "screenshots": [
@@ -1340,9 +1394,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.supercell.brawlstars?version=latest",
+      "apkFileName": "com.supercell.brawlstars.apk"
     },
     {
       "id": "com.innersloth.spacemafia--third-party",
@@ -1354,10 +1410,10 @@
       "description": "Work together to complete tasks aboard a spaceship while identifying impostors among the crew.",
       "developer": "Innersloth LLC",
       "developerWebsite": "https://www.innersloth.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.innersloth.spacemafia",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.innersloth.spacemafia?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pfGArJJx-vtMRVu2-ziedzAhTLsHgks6N3mNyyOC0oxRdsXINGwdd9h4ZutdTG7MfgiqlDXBXnk-kNo-Fns70Q=w240-h480",
       "screenshots": [
@@ -1384,9 +1440,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.innersloth.spacemafia?version=latest",
+      "apkFileName": "com.innersloth.spacemafia.apk"
     },
     {
       "id": "com.rovio.baba--third-party",
@@ -1398,10 +1456,10 @@
       "description": "Launch birds with unique abilities to topple structures, defeat pigs and solve physics-based levels.",
       "developer": "Rovio Entertainment Oy",
       "developerWebsite": "https://www.rovio.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.rovio.baba",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.rovio.baba?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/XrA1acf-l1YT0jw0QTxWqpJLE_TYSgdGpWE1vrEepFpA2128Zx4to0ARPvKFdhT5vAc0LHHC7xAAwa8aABIFeg=w240-h480",
       "screenshots": [
@@ -1428,9 +1486,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.rovio.baba?version=latest",
+      "apkFileName": "com.rovio.baba.apk"
     },
     {
       "id": "com.firsttouchgames.dls7--third-party",
@@ -1442,10 +1502,10 @@
       "description": "Build your dream football team, sign players, manage your club and compete in football matches.",
       "developer": "First Touch Games Ltd.",
       "developerWebsite": "https://www.firsttouchgames.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.firsttouchgames.dls7",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.firsttouchgames.dls7?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYM_X5FYFFw2swRgZ1pH2VKAO11zUts9XoBwS0g1n8JbAf6TKiUsRZtzaatiUU1667LbFjdpXnu-nbxSMr5afJu9DN8YA=w240-h480",
       "screenshots": [
@@ -1472,9 +1532,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.firsttouchgames.dls7?version=latest",
+      "apkFileName": "com.firsttouchgames.dls7.apk"
     },
     {
       "id": "com.ea.gp.fifamobile--third-party",
@@ -1486,10 +1548,10 @@
       "description": "Build a football squad with licensed players and clubs, then play matches and competitive events.",
       "developer": "ELECTRONIC ARTS",
       "developerWebsite": "https://www.ea.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.ea.gp.fifamobile",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.ea.gp.fifamobile?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/uT1JkXWK9pv1DWWOuVebnsbATHMZmhG4LUDkvoXne9H2MDF1im00_-U4taZPifIBpJ47sA0i8IoCh5aEVuUG5JI=w240-h480",
       "screenshots": [
@@ -1516,9 +1578,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.ea.gp.fifamobile?version=latest",
+      "apkFileName": "com.ea.gp.fifamobile.apk"
     },
     {
       "id": "us.zoom.videomeetings--third-party",
@@ -1575,10 +1639,10 @@
       "description": "Stream films, series and documentaries, discover recommendations and manage your viewing on supported devices.",
       "developer": "Netflix, Inc.",
       "developerWebsite": "https://www.netflix.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.netflix.mediaclient",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.netflix.mediaclient?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/fXVS45nukV1x9PYVSKHkCQK0QGCOishIvAOxIZS3sgRem8HS7l9l94_Ggj-WZPrTLePRdNYN4pp4SPAQL7oS0PU=w240-h480",
       "screenshots": [
@@ -1605,9 +1669,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.netflix.mediaclient?version=latest",
+      "apkFileName": "com.netflix.mediaclient.apk"
     },
     {
       "id": "com.duolingo--third-party",
@@ -1619,10 +1685,10 @@
       "description": "Learn languages with short interactive lessons, practice exercises and daily learning goals.",
       "developer": "Duolingo",
       "developerWebsite": "https://www.duolingo.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.duolingo",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.duolingo?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg=w240-h480",
       "screenshots": [
@@ -1649,9 +1715,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.duolingo?version=latest",
+      "apkFileName": "com.duolingo.apk"
     },
     {
       "id": "com.microsoft.office.officehubrow--third-party",
@@ -1663,10 +1731,10 @@
       "description": "An AI assistant for work and everyday tasks, with chat, writing, research and help across Microsoft services.",
       "developer": "Microsoft Corporation",
       "developerWebsite": "https://www.microsoft.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.microsoft.office.officehubrow",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.microsoft.office.officehubrow?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg=w240-h480",
       "screenshots": [
@@ -1693,9 +1761,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.microsoft.office.officehubrow?version=latest",
+      "apkFileName": "com.microsoft.office.officehubrow.apk"
     },
     {
       "id": "com.mojang.minecraftpe--third-party",
@@ -1751,10 +1821,10 @@
       "description": "Build a town, grow crops, run factories and complete match-three puzzles in a colorful farming and city-building game.",
       "developer": "Playrix",
       "developerWebsite": "https://www.playrix.com/",
-      "sourceUrl": "",
+      "sourceUrl": "https://apkpure.net/com.playrix.township",
       "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "downloadUrl": "https://d.apkpure.net/b/APK/com.playrix.township?version=latest",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU=w240-h480",
       "screenshots": [
@@ -1781,9 +1851,11 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk",
-      "featured": true
+      "downloadSource": "apkpure_direct",
+      "downloadStatus": "partner-direct-route-configured",
+      "featured": true,
+      "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.playrix.township?version=latest",
+      "apkFileName": "com.playrix.township.apk"
     }
   ],
   "display": {
