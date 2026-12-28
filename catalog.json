@@ -93,7 +93,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.facebook.katana?version=latest",
-      "apkFileName": "com.facebook.katana.apk",
+      "apkFileName": "Facebook.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.facebook.katana",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -143,7 +143,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.instagram.android?version=latest",
-      "apkFileName": "com.instagram.android.apk",
+      "apkFileName": "Instagram.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.instagram.android",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -239,7 +239,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.facebook.orca?version=latest",
-      "apkFileName": "com.facebook.orca.apk",
+      "apkFileName": "Messenger.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.facebook.orca",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -289,7 +289,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.snapchat.android?version=latest",
-      "apkFileName": "com.snapchat.android.apk",
+      "apkFileName": "Snapchat.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.snapchat.android",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -339,7 +339,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.android.chrome?version=latest",
-      "apkFileName": "com.android.chrome.apk",
+      "apkFileName": "Google-Chrome.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.android.chrome",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -389,7 +389,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.gm?version=latest",
-      "apkFileName": "com.google.android.gm.apk",
+      "apkFileName": "Gmail.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.gm",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -439,7 +439,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.maps?version=latest",
-      "apkFileName": "com.google.android.apps.maps.apk",
+      "apkFileName": "Google-Maps.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.apps.maps",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -489,7 +489,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.spotify.music?version=latest",
-      "apkFileName": "com.spotify.music.apk",
+      "apkFileName": "Spotify.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.spotify.music",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -539,7 +539,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.lemon.lvoverseas?version=latest",
-      "apkFileName": "com.lemon.lvoverseas.apk",
+      "apkFileName": "CapCut.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.lemon.lvoverseas",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -589,7 +589,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.canva.editor?version=latest",
-      "apkFileName": "com.canva.editor.apk",
+      "apkFileName": "Canva.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.canva.editor",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -639,7 +639,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.openai.chatgpt?version=latest",
-      "apkFileName": "com.openai.chatgpt.apk",
+      "apkFileName": "ChatGPT.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.openai.chatgpt",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -688,7 +688,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.truecaller?version=latest",
-      "apkFileName": "com.truecaller.apk",
+      "apkFileName": "Truecaller.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.truecaller",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -738,7 +738,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.photos?version=latest",
-      "apkFileName": "com.google.android.apps.photos.apk",
+      "apkFileName": "Google-Photos.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.apps.photos",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -788,7 +788,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.docs?version=latest",
-      "apkFileName": "com.google.android.apps.docs.apk",
+      "apkFileName": "Google-Drive.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.apps.docs",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -838,7 +838,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.discord?version=latest",
-      "apkFileName": "com.discord.apk",
+      "apkFileName": "Discord.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.discord",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -888,7 +888,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.pinterest?version=latest",
-      "apkFileName": "com.pinterest.apk",
+      "apkFileName": "Pinterest.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.pinterest",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -938,7 +938,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.youtube?version=latest",
-      "apkFileName": "com.google.android.youtube.apk",
+      "apkFileName": "YouTube.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.youtube",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -988,7 +988,7 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.zhiliaoapp.musically?version=latest",
-      "apkFileName": "com.zhiliaoapp.musically.apk",
+      "apkFileName": "TikTok.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.zhiliaoapp.musically",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1038,7 +1038,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.roblox.client?version=latest",
-      "apkFileName": "com.roblox.client.apk",
+      "apkFileName": "Roblox.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.roblox.client",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1087,7 +1087,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.dts.freefireth?version=latest",
-      "apkFileName": "com.dts.freefireth.apk",
+      "apkFileName": "Free-Fire-Winterlands.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.dts.freefireth",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1136,7 +1136,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.tencent.ig?version=latest",
-      "apkFileName": "com.tencent.ig.apk",
+      "apkFileName": "PUBG-MOBILE.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.tencent.ig",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1185,7 +1185,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.king.candycrushsaga?version=latest",
-      "apkFileName": "com.king.candycrushsaga.apk",
+      "apkFileName": "Candy-Crush-Saga.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.king.candycrushsaga",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1234,7 +1234,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.supercell.clashofclans?version=latest",
-      "apkFileName": "com.supercell.clashofclans.apk",
+      "apkFileName": "Clash-of-Clans.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.supercell.clashofclans",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1283,7 +1283,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.activision.callofduty.shooter?version=latest",
-      "apkFileName": "com.activision.callofduty.shooter.apk",
+      "apkFileName": "Call-of-Duty-Mobile.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.activision.callofduty.shooter",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1332,7 +1332,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.kitkagames.fallbuddies?version=latest",
-      "apkFileName": "com.kitkagames.fallbuddies.apk",
+      "apkFileName": "Stumble-Guys.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.kitkagames.fallbuddies",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1381,7 +1381,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.imangi.templerun2?version=latest",
-      "apkFileName": "com.imangi.templerun2.apk",
+      "apkFileName": "Temple-Run-2.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.imangi.templerun2",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1430,7 +1430,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.miniclip.eightballpool?version=latest",
-      "apkFileName": "com.miniclip.eightballpool.apk",
+      "apkFileName": "8-Ball-Pool.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.miniclip.eightballpool",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1479,7 +1479,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.supercell.brawlstars?version=latest",
-      "apkFileName": "com.supercell.brawlstars.apk",
+      "apkFileName": "Brawl-Stars.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.supercell.brawlstars",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1528,7 +1528,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.innersloth.spacemafia?version=latest",
-      "apkFileName": "com.innersloth.spacemafia.apk",
+      "apkFileName": "Among-Us.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.innersloth.spacemafia",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1577,7 +1577,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.rovio.baba?version=latest",
-      "apkFileName": "com.rovio.baba.apk",
+      "apkFileName": "Angry-Birds-2.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.rovio.baba",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1626,7 +1626,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.firsttouchgames.dls7?version=latest",
-      "apkFileName": "com.firsttouchgames.dls7.apk",
+      "apkFileName": "Dream-League-Soccer-2027.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.firsttouchgames.dls7",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1675,7 +1675,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.ea.gp.fifamobile?version=latest",
-      "apkFileName": "com.ea.gp.fifamobile.apk",
+      "apkFileName": "EA-SPORTS-FC-Soccer-Mobile-27.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.ea.gp.fifamobile",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1769,7 +1769,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.netflix.mediaclient?version=latest",
-      "apkFileName": "com.netflix.mediaclient.apk",
+      "apkFileName": "Netflix.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.netflix.mediaclient",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1818,7 +1818,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.duolingo?version=latest",
-      "apkFileName": "com.duolingo.apk",
+      "apkFileName": "Duolingo-Learn-Languages.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.duolingo",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1867,7 +1867,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.microsoft.office.officehubrow?version=latest",
-      "apkFileName": "com.microsoft.office.officehubrow.apk",
+      "apkFileName": "Microsoft-Copilot.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.microsoft.office.officehubrow",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
@@ -1960,7 +1960,7 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.playrix.township?version=latest",
-      "apkFileName": "com.playrix.township.apk",
+      "apkFileName": "Township.apk",
       "downloadProvider": "APKPure",
       "downloadProviderPage": "https://apkpure.net/search?q=com.playrix.township",
       "downloadFormat": "APK (XAPK fallback if APK unavailable)"
