@@ -251,6 +251,13 @@
         "b0dca324812cd8e56eeffc390030d55639e4bfae0962bbd47bf816bd2dd9fc83"
       ],
       "updatedAt": "2026-12-28T19:07:57.995Z"
+    },
+    "us.zoom.videomeetings--third-party": {
+      "count": 1,
+      "visitors": [
+        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
+      ],
+      "updatedAt": "2026-12-28T19:10:18.952Z"
     }
   }
 }
