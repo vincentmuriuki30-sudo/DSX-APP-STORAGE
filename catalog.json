@@ -58,7 +58,7 @@
       "description": "Connect with friends and communities, share photos and videos, follow creators, discover Marketplace listings and keep up with updates in your feed.",
       "developer": "Meta Platforms, Inc.",
       "developerWebsite": "https://about.meta.com/technologies/facebook/",
-      "sourceUrl": "https://apkpure.net/com.facebook.katana",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.facebook.katana?version=latest",
       "downloadMode": "hosted",
@@ -93,7 +93,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.facebook.katana?version=latest",
-      "apkFileName": "com.facebook.katana.apk"
+      "apkFileName": "com.facebook.katana.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.facebook.katana",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.instagram.android--third-party",
@@ -105,7 +108,7 @@
       "description": "Share photos, Stories and Reels, message friends, explore creators and discover content tailored to your interests.",
       "developer": "Instagram",
       "developerWebsite": "https://about.instagram.com/",
-      "sourceUrl": "https://apkpure.net/com.instagram.android",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.instagram.android?version=latest",
       "downloadMode": "hosted",
@@ -140,7 +143,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.instagram.android?version=latest",
-      "apkFileName": "com.instagram.android.apk"
+      "apkFileName": "com.instagram.android.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.instagram.android",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "org.telegram.messenger--third-party",
@@ -198,7 +204,7 @@
       "description": "Message and call friends, share photos and videos, create group conversations and connect with people on Messenger and Facebook.",
       "developer": "Meta Platforms, Inc.",
       "developerWebsite": "https://www.messenger.com/",
-      "sourceUrl": "https://apkpure.net/com.facebook.orca",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.facebook.orca?version=latest",
       "downloadMode": "hosted",
@@ -233,7 +239,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.facebook.orca?version=latest",
-      "apkFileName": "com.facebook.orca.apk"
+      "apkFileName": "com.facebook.orca.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.facebook.orca",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.snapchat.android--third-party",
@@ -245,7 +254,7 @@
       "description": "Share moments with friends through photo and video Snaps, Stories, chat, video calls, creative lenses and filters.",
       "developer": "Snap Inc",
       "developerWebsite": "https://www.snap.com/",
-      "sourceUrl": "https://apkpure.net/com.snapchat.android",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.snapchat.android?version=latest",
       "downloadMode": "hosted",
@@ -280,7 +289,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.snapchat.android?version=latest",
-      "apkFileName": "com.snapchat.android.apk"
+      "apkFileName": "com.snapchat.android.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.snapchat.android",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.android.chrome--third-party",
@@ -292,7 +304,7 @@
       "description": "Browse the web with Google Chrome. Sync bookmarks and passwords, search quickly, use Google services and browse across devices.",
       "developer": "Google LLC",
       "developerWebsite": "https://www.google.com/chrome/",
-      "sourceUrl": "https://apkpure.net/com.android.chrome",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.android.chrome?version=latest",
       "downloadMode": "hosted",
@@ -327,7 +339,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.android.chrome?version=latest",
-      "apkFileName": "com.android.chrome.apk"
+      "apkFileName": "com.android.chrome.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.android.chrome",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.google.android.gm--third-party",
@@ -339,7 +354,7 @@
       "description": "Manage email with Gmail. Organize messages, use spam protection, search your inbox, attach files and manage multiple accounts.",
       "developer": "Google LLC",
       "developerWebsite": "https://workspace.google.com/products/gmail/",
-      "sourceUrl": "https://apkpure.net/com.google.android.gm",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.gm?version=latest",
       "downloadMode": "hosted",
@@ -374,7 +389,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.gm?version=latest",
-      "apkFileName": "com.google.android.gm.apk"
+      "apkFileName": "com.google.android.gm.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.gm",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.google.android.apps.maps--third-party",
@@ -386,7 +404,7 @@
       "description": "Find places, explore local businesses, get directions and navigate with live traffic and public transport information.",
       "developer": "Google LLC",
       "developerWebsite": "https://maps.google.com/",
-      "sourceUrl": "https://apkpure.net/com.google.android.apps.maps",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.apps.maps?version=latest",
       "downloadMode": "hosted",
@@ -421,7 +439,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.maps?version=latest",
-      "apkFileName": "com.google.android.apps.maps.apk"
+      "apkFileName": "com.google.android.apps.maps.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.apps.maps",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.spotify.music--third-party",
@@ -433,7 +454,7 @@
       "description": "Listen to music, discover artists, build playlists and enjoy podcasts and audiobooks. Free listening includes ads and optional paid plans.",
       "developer": "Spotify AB",
       "developerWebsite": "https://www.spotify.com/",
-      "sourceUrl": "https://apkpure.net/com.spotify.music",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.spotify.music?version=latest",
       "downloadMode": "hosted",
@@ -468,7 +489,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.spotify.music?version=latest",
-      "apkFileName": "com.spotify.music.apk"
+      "apkFileName": "com.spotify.music.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.spotify.music",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.lemon.lvoverseas--third-party",
@@ -480,7 +504,7 @@
       "description": "Edit videos with templates, effects, transitions, captions, audio tools and creative editing features for social content.",
       "developer": "Bytedance Pte. Ltd.",
       "developerWebsite": "https://www.capcut.com/",
-      "sourceUrl": "https://apkpure.net/com.lemon.lvoverseas",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.lemon.lvoverseas?version=latest",
       "downloadMode": "hosted",
@@ -515,7 +539,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.lemon.lvoverseas?version=latest",
-      "apkFileName": "com.lemon.lvoverseas.apk"
+      "apkFileName": "com.lemon.lvoverseas.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.lemon.lvoverseas",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.canva.editor--third-party",
@@ -527,7 +554,7 @@
       "description": "Create designs, presentations, posters, social posts and videos with templates, photo tools and collaborative design features.",
       "developer": "Canva",
       "developerWebsite": "https://www.canva.com/",
-      "sourceUrl": "https://apkpure.net/com.canva.editor",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.canva.editor?version=latest",
       "downloadMode": "hosted",
@@ -562,7 +589,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.canva.editor?version=latest",
-      "apkFileName": "com.canva.editor.apk"
+      "apkFileName": "com.canva.editor.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.canva.editor",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.openai.chatgpt--third-party",
@@ -574,7 +604,7 @@
       "description": "An AI assistant for writing, learning, brainstorming, summarizing, coding, asking questions and working with images and voice.",
       "developer": "OpenAI",
       "developerWebsite": "https://openai.com/chatgpt/",
-      "sourceUrl": "https://apkpure.net/com.openai.chatgpt",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.openai.chatgpt?version=latest",
       "downloadMode": "hosted",
@@ -609,7 +639,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.openai.chatgpt?version=latest",
-      "apkFileName": "com.openai.chatgpt.apk"
+      "apkFileName": "com.openai.chatgpt.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.openai.chatgpt",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.truecaller--third-party",
@@ -621,7 +654,7 @@
       "description": "Identify callers, help screen unwanted calls and messages, and manage communication with caller identification and spam protection tools.",
       "developer": "Truecaller",
       "developerWebsite": "https://www.truecaller.com/",
-      "sourceUrl": "https://apkpure.net/com.truecaller",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.truecaller?version=latest",
       "downloadMode": "hosted",
@@ -655,7 +688,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.truecaller?version=latest",
-      "apkFileName": "com.truecaller.apk"
+      "apkFileName": "com.truecaller.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.truecaller",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.google.android.apps.photos--third-party",
@@ -667,7 +703,7 @@
       "description": "Back up, organize, search, edit and share photos and videos, with cloud storage and smart photo discovery features.",
       "developer": "Google LLC",
       "developerWebsite": "https://photos.google.com/",
-      "sourceUrl": "https://apkpure.net/com.google.android.apps.photos",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.apps.photos?version=latest",
       "downloadMode": "hosted",
@@ -702,7 +738,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.photos?version=latest",
-      "apkFileName": "com.google.android.apps.photos.apk"
+      "apkFileName": "com.google.android.apps.photos.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.apps.photos",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.google.android.apps.docs--third-party",
@@ -714,7 +753,7 @@
       "description": "Store, organize, access and share files securely, and collaborate on documents from your phone or computer.",
       "developer": "Google LLC",
       "developerWebsite": "https://www.google.com/drive/",
-      "sourceUrl": "https://apkpure.net/com.google.android.apps.docs",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.apps.docs?version=latest",
       "downloadMode": "hosted",
@@ -749,7 +788,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.apps.docs?version=latest",
-      "apkFileName": "com.google.android.apps.docs.apk"
+      "apkFileName": "com.google.android.apps.docs.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.apps.docs",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.discord--third-party",
@@ -761,7 +803,7 @@
       "description": "Join communities, chat in text channels, talk in voice rooms, share media and connect with friends and gaming groups.",
       "developer": "Discord Inc.",
       "developerWebsite": "https://discord.com/",
-      "sourceUrl": "https://apkpure.net/com.discord",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.discord?version=latest",
       "downloadMode": "hosted",
@@ -796,7 +838,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.discord?version=latest",
-      "apkFileName": "com.discord.apk"
+      "apkFileName": "com.discord.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.discord",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.pinterest--third-party",
@@ -808,7 +853,7 @@
       "description": "Discover ideas and inspiration, save Pins to boards and explore recipes, style, design, projects and creative interests.",
       "developer": "Pinterest",
       "developerWebsite": "https://www.pinterest.com/",
-      "sourceUrl": "https://apkpure.net/com.pinterest",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.pinterest?version=latest",
       "downloadMode": "hosted",
@@ -843,7 +888,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.pinterest?version=latest",
-      "apkFileName": "com.pinterest.apk"
+      "apkFileName": "com.pinterest.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.pinterest",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.google.android.youtube--third-party",
@@ -855,7 +903,7 @@
       "description": "Watch videos, follow channels, explore trending topics, stream live content and create or upload videos from your phone.",
       "developer": "Google LLC",
       "developerWebsite": "https://www.youtube.com/",
-      "sourceUrl": "https://apkpure.net/com.google.android.youtube",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.google.android.youtube?version=latest",
       "downloadMode": "hosted",
@@ -890,7 +938,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.google.android.youtube?version=latest",
-      "apkFileName": "com.google.android.youtube.apk"
+      "apkFileName": "com.google.android.youtube.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.google.android.youtube",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.zhiliaoapp.musically--third-party",
@@ -902,7 +953,7 @@
       "description": "Discover short videos, follow creators, watch LIVE streams and create clips with built-in editing tools, effects and sounds.",
       "developer": "TikTok Pte. Ltd.",
       "developerWebsite": "https://www.tiktok.com/",
-      "sourceUrl": "https://apkpure.net/com.zhiliaoapp.musically",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.zhiliaoapp.musically?version=latest",
       "downloadMode": "hosted",
@@ -937,7 +988,10 @@
       "downloadSource": "apkpure_direct",
       "downloadStatus": "partner-direct-route-configured",
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.zhiliaoapp.musically?version=latest",
-      "apkFileName": "com.zhiliaoapp.musically.apk"
+      "apkFileName": "com.zhiliaoapp.musically.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.zhiliaoapp.musically",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.roblox.client--third-party",
@@ -949,7 +1003,7 @@
       "description": "Roblox is an online platform where you can explore millions of player-created experiences, play with friends, customize your avatar and create your own worlds.",
       "developer": "Roblox Corporation",
       "developerWebsite": "https://www.roblox.com/",
-      "sourceUrl": "https://apkpure.net/com.roblox.client",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.roblox.client?version=latest",
       "downloadMode": "hosted",
@@ -984,7 +1038,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.roblox.client?version=latest",
-      "apkFileName": "com.roblox.client.apk"
+      "apkFileName": "com.roblox.client.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.roblox.client",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.dts.freefireth--third-party",
@@ -996,7 +1053,7 @@
       "description": "A fast-paced battle royale shooter where players compete to survive, collect gear and be the last squad standing.",
       "developer": "GARENA INTERNATIONAL I",
       "developerWebsite": "https://ff.garena.com/",
-      "sourceUrl": "https://apkpure.net/com.dts.freefireth",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.dts.freefireth?version=latest",
       "downloadMode": "hosted",
@@ -1030,7 +1087,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.dts.freefireth?version=latest",
-      "apkFileName": "com.dts.freefireth.apk"
+      "apkFileName": "com.dts.freefireth.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.dts.freefireth",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.tencent.ig--third-party",
@@ -1042,7 +1102,7 @@
       "description": "A mobile battle royale game featuring large maps, team play, multiple modes and competitive survival matches.",
       "developer": "Level Infinite",
       "developerWebsite": "https://www.pubgmobile.com/",
-      "sourceUrl": "https://apkpure.net/com.tencent.ig",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.tencent.ig?version=latest",
       "downloadMode": "hosted",
@@ -1076,7 +1136,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.tencent.ig?version=latest",
-      "apkFileName": "com.tencent.ig.apk"
+      "apkFileName": "com.tencent.ig.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.tencent.ig",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.king.candycrushsaga--third-party",
@@ -1088,7 +1151,7 @@
       "description": "A colorful match-three puzzle game with thousands of levels, special candies, boosters and daily challenges.",
       "developer": "King",
       "developerWebsite": "https://www.king.com/",
-      "sourceUrl": "https://apkpure.net/com.king.candycrushsaga",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.king.candycrushsaga?version=latest",
       "downloadMode": "hosted",
@@ -1122,7 +1185,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.king.candycrushsaga?version=latest",
-      "apkFileName": "com.king.candycrushsaga.apk"
+      "apkFileName": "com.king.candycrushsaga.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.king.candycrushsaga",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.supercell.clashofclans--third-party",
@@ -1134,7 +1200,7 @@
       "description": "Build and defend a village, train troops, join a clan and battle other players in a strategy game.",
       "developer": "Supercell",
       "developerWebsite": "https://supercell.com/",
-      "sourceUrl": "https://apkpure.net/com.supercell.clashofclans",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.supercell.clashofclans?version=latest",
       "downloadMode": "hosted",
@@ -1168,7 +1234,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.supercell.clashofclans?version=latest",
-      "apkFileName": "com.supercell.clashofclans.apk"
+      "apkFileName": "com.supercell.clashofclans.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.supercell.clashofclans",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.activision.callofduty.shooter--third-party",
@@ -1180,7 +1249,7 @@
       "description": "A mobile first-person shooter with multiplayer battles, competitive modes and a battle royale experience.",
       "developer": "Activision Publishing, Inc.",
       "developerWebsite": "https://www.callofduty.com/mobile",
-      "sourceUrl": "https://apkpure.net/com.activision.callofduty.shooter",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.activision.callofduty.shooter?version=latest",
       "downloadMode": "hosted",
@@ -1214,7 +1283,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.activision.callofduty.shooter?version=latest",
-      "apkFileName": "com.activision.callofduty.shooter.apk"
+      "apkFileName": "com.activision.callofduty.shooter.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.activision.callofduty.shooter",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.kitkagames.fallbuddies--third-party",
@@ -1226,7 +1298,7 @@
       "description": "A multiplayer party knockout game with obstacle courses, chaotic races and rounds for up to 32 players.",
       "developer": "Scopely",
       "developerWebsite": "https://www.stumbleguys.com/",
-      "sourceUrl": "https://apkpure.net/com.kitkagames.fallbuddies",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.kitkagames.fallbuddies?version=latest",
       "downloadMode": "hosted",
@@ -1260,7 +1332,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.kitkagames.fallbuddies?version=latest",
-      "apkFileName": "com.kitkagames.fallbuddies.apk"
+      "apkFileName": "com.kitkagames.fallbuddies.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.kitkagames.fallbuddies",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.imangi.templerun2--third-party",
@@ -1272,7 +1347,7 @@
       "description": "Run, jump, slide and turn through dangerous paths while escaping monsters and collecting coins.",
       "developer": "Imangi Studios",
       "developerWebsite": "https://www.imangistudios.com/",
-      "sourceUrl": "https://apkpure.net/com.imangi.templerun2",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.imangi.templerun2?version=latest",
       "downloadMode": "hosted",
@@ -1306,7 +1381,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.imangi.templerun2?version=latest",
-      "apkFileName": "com.imangi.templerun2.apk"
+      "apkFileName": "com.imangi.templerun2.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.imangi.templerun2",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.miniclip.eightballpool--third-party",
@@ -1318,7 +1396,7 @@
       "description": "Play classic 8-ball pool matches, challenge friends and compete in online multiplayer tournaments.",
       "developer": "Miniclip.com",
       "developerWebsite": "https://www.miniclip.com/",
-      "sourceUrl": "https://apkpure.net/com.miniclip.eightballpool",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.miniclip.eightballpool?version=latest",
       "downloadMode": "hosted",
@@ -1352,7 +1430,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.miniclip.eightballpool?version=latest",
-      "apkFileName": "com.miniclip.eightballpool.apk"
+      "apkFileName": "com.miniclip.eightballpool.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.miniclip.eightballpool",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.supercell.brawlstars--third-party",
@@ -1364,7 +1445,7 @@
       "description": "Fast multiplayer battles with a roster of unique brawlers, different game modes and team competitions.",
       "developer": "Supercell",
       "developerWebsite": "https://supercell.com/",
-      "sourceUrl": "https://apkpure.net/com.supercell.brawlstars",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.supercell.brawlstars?version=latest",
       "downloadMode": "hosted",
@@ -1398,7 +1479,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.supercell.brawlstars?version=latest",
-      "apkFileName": "com.supercell.brawlstars.apk"
+      "apkFileName": "com.supercell.brawlstars.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.supercell.brawlstars",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.innersloth.spacemafia--third-party",
@@ -1410,7 +1494,7 @@
       "description": "Work together to complete tasks aboard a spaceship while identifying impostors among the crew.",
       "developer": "Innersloth LLC",
       "developerWebsite": "https://www.innersloth.com/",
-      "sourceUrl": "https://apkpure.net/com.innersloth.spacemafia",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.innersloth.spacemafia?version=latest",
       "downloadMode": "hosted",
@@ -1444,7 +1528,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.innersloth.spacemafia?version=latest",
-      "apkFileName": "com.innersloth.spacemafia.apk"
+      "apkFileName": "com.innersloth.spacemafia.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.innersloth.spacemafia",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.rovio.baba--third-party",
@@ -1456,7 +1543,7 @@
       "description": "Launch birds with unique abilities to topple structures, defeat pigs and solve physics-based levels.",
       "developer": "Rovio Entertainment Oy",
       "developerWebsite": "https://www.rovio.com/",
-      "sourceUrl": "https://apkpure.net/com.rovio.baba",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.rovio.baba?version=latest",
       "downloadMode": "hosted",
@@ -1490,7 +1577,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.rovio.baba?version=latest",
-      "apkFileName": "com.rovio.baba.apk"
+      "apkFileName": "com.rovio.baba.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.rovio.baba",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.firsttouchgames.dls7--third-party",
@@ -1502,7 +1592,7 @@
       "description": "Build your dream football team, sign players, manage your club and compete in football matches.",
       "developer": "First Touch Games Ltd.",
       "developerWebsite": "https://www.firsttouchgames.com/",
-      "sourceUrl": "https://apkpure.net/com.firsttouchgames.dls7",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.firsttouchgames.dls7?version=latest",
       "downloadMode": "hosted",
@@ -1536,7 +1626,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.firsttouchgames.dls7?version=latest",
-      "apkFileName": "com.firsttouchgames.dls7.apk"
+      "apkFileName": "com.firsttouchgames.dls7.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.firsttouchgames.dls7",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.ea.gp.fifamobile--third-party",
@@ -1548,7 +1641,7 @@
       "description": "Build a football squad with licensed players and clubs, then play matches and competitive events.",
       "developer": "ELECTRONIC ARTS",
       "developerWebsite": "https://www.ea.com/",
-      "sourceUrl": "https://apkpure.net/com.ea.gp.fifamobile",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.ea.gp.fifamobile?version=latest",
       "downloadMode": "hosted",
@@ -1582,7 +1675,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.ea.gp.fifamobile?version=latest",
-      "apkFileName": "com.ea.gp.fifamobile.apk"
+      "apkFileName": "com.ea.gp.fifamobile.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.ea.gp.fifamobile",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "us.zoom.videomeetings--third-party",
@@ -1639,7 +1735,7 @@
       "description": "Stream films, series and documentaries, discover recommendations and manage your viewing on supported devices.",
       "developer": "Netflix, Inc.",
       "developerWebsite": "https://www.netflix.com/",
-      "sourceUrl": "https://apkpure.net/com.netflix.mediaclient",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.netflix.mediaclient?version=latest",
       "downloadMode": "hosted",
@@ -1673,7 +1769,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.netflix.mediaclient?version=latest",
-      "apkFileName": "com.netflix.mediaclient.apk"
+      "apkFileName": "com.netflix.mediaclient.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.netflix.mediaclient",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.duolingo--third-party",
@@ -1685,7 +1784,7 @@
       "description": "Learn languages with short interactive lessons, practice exercises and daily learning goals.",
       "developer": "Duolingo",
       "developerWebsite": "https://www.duolingo.com/",
-      "sourceUrl": "https://apkpure.net/com.duolingo",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.duolingo?version=latest",
       "downloadMode": "hosted",
@@ -1719,7 +1818,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.duolingo?version=latest",
-      "apkFileName": "com.duolingo.apk"
+      "apkFileName": "com.duolingo.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.duolingo",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.microsoft.office.officehubrow--third-party",
@@ -1731,7 +1833,7 @@
       "description": "An AI assistant for work and everyday tasks, with chat, writing, research and help across Microsoft services.",
       "developer": "Microsoft Corporation",
       "developerWebsite": "https://www.microsoft.com/",
-      "sourceUrl": "https://apkpure.net/com.microsoft.office.officehubrow",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.microsoft.office.officehubrow?version=latest",
       "downloadMode": "hosted",
@@ -1765,7 +1867,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.microsoft.office.officehubrow?version=latest",
-      "apkFileName": "com.microsoft.office.officehubrow.apk"
+      "apkFileName": "com.microsoft.office.officehubrow.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.microsoft.office.officehubrow",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     },
     {
       "id": "com.mojang.minecraftpe--third-party",
@@ -1821,7 +1926,7 @@
       "description": "Build a town, grow crops, run factories and complete match-three puzzles in a colorful farming and city-building game.",
       "developer": "Playrix",
       "developerWebsite": "https://www.playrix.com/",
-      "sourceUrl": "https://apkpure.net/com.playrix.township",
+      "sourceUrl": "",
       "officialDownloadUrl": "",
       "downloadUrl": "https://d.apkpure.net/b/APK/com.playrix.township?version=latest",
       "downloadMode": "hosted",
@@ -1855,7 +1960,10 @@
       "downloadStatus": "partner-direct-route-configured",
       "featured": true,
       "downloadFallbackUrl": "https://d.apkpure.net/b/XAPK/com.playrix.township?version=latest",
-      "apkFileName": "com.playrix.township.apk"
+      "apkFileName": "com.playrix.township.apk",
+      "downloadProvider": "APKPure",
+      "downloadProviderPage": "https://apkpure.net/search?q=com.playrix.township",
+      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
     }
   ],
   "display": {
