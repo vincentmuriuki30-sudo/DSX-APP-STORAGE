@@ -172,11 +172,12 @@
       "updatedAt": "2026-12-28T00:10:37.084Z"
     },
     "com.dts.freefireth--third-party": {
-      "count": 1,
+      "count": 2,
       "visitors": [
-        "4c5c7c1c4c303e2c53ab7774c481e546e9fdcebf051f2f58c5542a7552b3de21"
+        "4c5c7c1c4c303e2c53ab7774c481e546e9fdcebf051f2f58c5542a7552b3de21",
+        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
       ],
-      "updatedAt": "2026-12-27T23:21:12.051Z"
+      "updatedAt": "2026-12-28T00:52:01.110Z"
     },
     "com.playrix.township--third-party": {
       "count": 1,
