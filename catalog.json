@@ -1753,7 +1753,7 @@
       "developerWebsite": "https://www.duolingo.com/",
       "sourceUrl": "",
       "officialDownloadUrl": "",
-      "downloadUrl": "https://apkcombo.com/genericApp/com.duolingo/download/apk",
+      "downloadUrl": "https://duolingo.en.uptodown.com/android/download",
       "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg=w240-h480",
@@ -1781,13 +1781,13 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "apkcombo_direct",
-      "downloadStatus": "partner-direct-route-configured",
+      "downloadSource": "uptodown_dynamic",
+      "downloadStatus": "dynamic-file-resolution-enabled",
       "featured": true,
       "apkFileName": "Duolingo-Learn-Languages.apk",
-      "downloadProvider": "APKCombo",
-      "downloadProviderPage": "https://apkpure.net/search?q=com.duolingo",
-      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
+      "downloadProvider": "Uptodown",
+      "downloadProviderPage": "https://duolingo.en.uptodown.com/android",
+      "downloadFormat": "APK or XAPK (detected from actual file response)"
     },
     {
       "id": "com.microsoft.office.officehubrow--third-party",
@@ -1801,7 +1801,7 @@
       "developerWebsite": "https://www.microsoft.com/",
       "sourceUrl": "",
       "officialDownloadUrl": "",
-      "downloadUrl": "https://apkcombo.com/genericApp/com.microsoft.office.officehubrow/download/apk",
+      "downloadUrl": "https://microsoft-copilot.en.uptodown.com/android/download",
       "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg=w240-h480",
@@ -1829,13 +1829,13 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "apkcombo_direct",
-      "downloadStatus": "partner-direct-route-configured",
+      "downloadSource": "uptodown_dynamic",
+      "downloadStatus": "dynamic-file-resolution-enabled",
       "featured": true,
       "apkFileName": "Microsoft-Copilot.apk",
-      "downloadProvider": "APKCombo",
-      "downloadProviderPage": "https://apkpure.net/search?q=com.microsoft.office.officehubrow",
-      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
+      "downloadProvider": "Uptodown",
+      "downloadProviderPage": "https://microsoft-copilot.en.uptodown.com/android",
+      "downloadFormat": "APK or XAPK (detected from actual file response)"
     },
     {
       "id": "com.mojang.minecraftpe--third-party",
@@ -1893,7 +1893,7 @@
       "developerWebsite": "https://www.playrix.com/",
       "sourceUrl": "",
       "officialDownloadUrl": "",
-      "downloadUrl": "https://apkcombo.com/genericApp/com.playrix.township/download/apk",
+      "downloadUrl": "https://township.en.uptodown.com/android/download",
       "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU=w240-h480",
@@ -1921,13 +1921,13 @@
       "createdAt": "2026-12-28T23:07:41.020Z",
       "updatedAt": "2026-12-28T23:07:41.020Z",
       "publishedAt": "2026-12-28T23:07:41.020Z",
-      "downloadSource": "apkcombo_direct",
-      "downloadStatus": "partner-direct-route-configured",
+      "downloadSource": "uptodown_dynamic",
+      "downloadStatus": "dynamic-file-resolution-enabled",
       "featured": true,
       "apkFileName": "Township.apk",
-      "downloadProvider": "APKCombo",
-      "downloadProviderPage": "https://apkpure.net/search?q=com.playrix.township",
-      "downloadFormat": "APK (XAPK fallback if APK unavailable)"
+      "downloadProvider": "Uptodown",
+      "downloadProviderPage": "https://township.en.uptodown.com/android",
+      "downloadFormat": "APK or XAPK (detected from actual file response)"
     }
   ],
   "display": {
