@@ -12,18 +12,18 @@
       "description": "Free private messaging and voice and video calling. Send messages, photos, videos, voice notes and documents, and make group calls with end-to-end encryption.",
       "developer": "WhatsApp LLC",
       "developerWebsite": "https://www.whatsapp.com/",
-      "sourceUrl": "",
-      "officialDownloadUrl": "",
-      "downloadUrl": "",
-      "downloadMode": "hosted-pending",
+      "sourceUrl": "https://www.whatsapp.com/download/android",
+      "officialDownloadUrl": "https://www.whatsapp.com/download/android",
+      "downloadUrl": "https://www.whatsapp.com/download/android",
+      "downloadMode": "hosted",
       "appType": "third_party",
       "iconUrl": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=w240-h480",
       "screenshots": [
         "https://play-lh.googleusercontent.com/GQF4h3VL-kklOrVS_f1QRAJJZa2zQyVNcFbKdOIkvI_Pcu1op0Sy3uiryiTxpdcCDs7vEDA9eq0eWbxo0fx_wc8=w526-h296",
         "https://play-lh.googleusercontent.com/Q042rTbs53V_jW_c5fMqnNLCf-FBKiO2KiFKJJACa65oMCkaxqDSFKPQ7TH8nYetS-js-fMV7ptXSsF-aCkvcw=w526-h296"
       ],
-      "versionName": "Latest version on Google Play",
-      "version": "Latest version on Google Play",
+      "versionName": "Latest official WhatsApp Android APK",
+      "version": "Latest official WhatsApp Android APK",
       "versionCode": 0,
       "apkSizeBytes": 0,
       "appSizeText": "See Google Play for current download size",
@@ -44,8 +44,9 @@
       "createdAt": "2026-12-28T00:00:00.000Z",
       "updatedAt": "2026-12-28T00:00:00.000Z",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "downloadSource": "pending",
-      "downloadStatus": "awaiting-dsx-apk"
+      "downloadSource": "whatsapp_official",
+      "downloadStatus": "official-dynamic-apk-configured",
+      "apkFileName": "WhatsApp.apk"
     },
     {
       "id": "com.facebook.katana--third-party",
