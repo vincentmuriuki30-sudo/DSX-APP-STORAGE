@@ -268,11 +268,12 @@
       "updatedAt": "2026-12-28T19:10:21.097Z"
     },
     "com.snapchat.android--third-party": {
-      "count": 1,
+      "count": 2,
       "visitors": [
-        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
+        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944",
+        "5f41ed6aa50ec474230bb676a9384c287be0eabf8aed806205783770d9d1029f"
       ],
-      "updatedAt": "2026-12-28T19:54:30.982Z"
+      "updatedAt": "2026-12-28T19:54:33.109Z"
     }
   }
 }
