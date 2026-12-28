@@ -185,6 +185,13 @@
         "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
       ],
       "updatedAt": "2026-12-28T00:11:36.786Z"
+    },
+    "com.openai.chatgpt--third-party": {
+      "count": 1,
+      "visitors": [
+        "991800ef88902aacda5d51e886e5315bcb0d199fabe7cf3dacb1d8040b72a944"
+      ],
+      "updatedAt": "2026-12-28T00:53:22.926Z"
     }
   }
 }
