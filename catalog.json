@@ -177,7 +177,9 @@
       "apkFileName": "NewPipe.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.schabi.newpipe/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.schabi.newpipe",
+      "featured": true
     },
     {
       "id": "de.danoeh.antennapod--third-party",
@@ -217,7 +219,9 @@
       "apkFileName": "AntennaPod.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/de.danoeh.antennapod/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=de.danoeh.antennapod",
+      "featured": true
     },
     {
       "id": "org.videolan.vlc--third-party",
@@ -257,7 +261,9 @@
       "apkFileName": "VLC.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.videolan.vlc/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.videolan.vlc",
+      "featured": true
     },
     {
       "id": "org.fdroid.fdroid--third-party",
@@ -297,7 +303,9 @@
       "apkFileName": "F-Droid.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fdroid.fdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fdroid.fdroid",
+      "featured": true
     },
     {
       "id": "com.termux--third-party",
@@ -337,7 +345,9 @@
       "apkFileName": "Termux.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.termux/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.termux",
+      "featured": true
     },
     {
       "id": "org.kde.kdeconnect_tp--third-party",
@@ -377,7 +387,9 @@
       "apkFileName": "KDE-Connect.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.kde.kdeconnect_tp/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.kde.kdeconnect_tp",
+      "featured": true
     },
     {
       "id": "com.nextcloud.client--third-party",
@@ -417,7 +429,9 @@
       "apkFileName": "Nextcloud.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.nextcloud.client/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.nextcloud.client",
+      "featured": true
     },
     {
       "id": "at.bitfire.davdroid--third-party",
@@ -457,7 +471,9 @@
       "apkFileName": "DAVx-.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/at.bitfire.davdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=at.bitfire.davdroid",
+      "featured": true
     },
     {
       "id": "net.sourceforge.opencamera--third-party",
@@ -497,7 +513,9 @@
       "apkFileName": "Open-Camera.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/net.sourceforge.opencamera/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=net.sourceforge.opencamera",
+      "featured": true
     },
     {
       "id": "com.beemdevelopment.aegis--third-party",
@@ -537,7 +555,9 @@
       "apkFileName": "Aegis-Authenticator.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.beemdevelopment.aegis/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.beemdevelopment.aegis",
+      "featured": true
     },
     {
       "id": "org.torproject.android--third-party",
@@ -577,7 +597,9 @@
       "apkFileName": "Orbot.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.torproject.android/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.torproject.android",
+      "featured": true
     },
     {
       "id": "eu.faircode.netguard--third-party",
@@ -617,7 +639,9 @@
       "apkFileName": "NetGuard.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/eu.faircode.netguard/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=eu.faircode.netguard",
+      "featured": true
     },
     {
       "id": "net.typeblog.shelter--third-party",
@@ -657,7 +681,8 @@
       "apkFileName": "Shelter.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/net.typeblog.shelter/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=net.typeblog.shelter"
     },
     {
       "id": "de.dennisguse.opentracks--third-party",
@@ -697,7 +722,8 @@
       "apkFileName": "OpenTracks.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/de.dennisguse.opentracks/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=de.dennisguse.opentracks"
     },
     {
       "id": "net.gsantner.markor--third-party",
@@ -737,7 +763,8 @@
       "apkFileName": "Markor.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/net.gsantner.markor/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=net.gsantner.markor"
     },
     {
       "id": "org.tasks--third-party",
@@ -777,7 +804,8 @@
       "apkFileName": "Tasks.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.tasks/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.tasks"
     },
     {
       "id": "org.isoron.uhabits--third-party",
@@ -817,7 +845,8 @@
       "apkFileName": "Loop-Habit-Tracker.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.isoron.uhabits/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.isoron.uhabits"
     },
     {
       "id": "ws.xsoh.etar--third-party",
@@ -857,7 +886,8 @@
       "apkFileName": "Etar-Calendar.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/ws.xsoh.etar/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=ws.xsoh.etar"
     },
     {
       "id": "org.wikipedia--third-party",
@@ -897,7 +927,8 @@
       "apkFileName": "Wikipedia.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.wikipedia/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.wikipedia"
     },
     {
       "id": "de.westnordost.streetcomplete--third-party",
@@ -937,7 +968,8 @@
       "apkFileName": "StreetComplete.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/de.westnordost.streetcomplete/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=de.westnordost.streetcomplete"
     },
     {
       "id": "app.organicmaps--third-party",
@@ -977,7 +1009,8 @@
       "apkFileName": "Organic-Maps.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/app.organicmaps/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=app.organicmaps"
     },
     {
       "id": "net.osmand.plus--third-party",
@@ -1017,7 +1050,8 @@
       "apkFileName": "OsmAnd-.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/net.osmand.plus/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=net.osmand.plus"
     },
     {
       "id": "org.koreader.launcher.fdroid--third-party",
@@ -1057,7 +1091,8 @@
       "apkFileName": "KOReader.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.koreader.launcher.fdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.koreader.launcher.fdroid"
     },
     {
       "id": "org.geometerplus.zlibrary.ui.android--third-party",
@@ -1097,7 +1132,8 @@
       "apkFileName": "FBReader.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.geometerplus.zlibrary.ui.android/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.geometerplus.zlibrary.ui.android"
     },
     {
       "id": "eu.siacs.conversations--third-party",
@@ -1137,7 +1173,8 @@
       "apkFileName": "Conversations.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/eu.siacs.conversations/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=eu.siacs.conversations"
     },
     {
       "id": "org.briarproject.briar.android--third-party",
@@ -1177,7 +1214,8 @@
       "apkFileName": "Briar.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.briarproject.briar.android/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.briarproject.briar.android"
     },
     {
       "id": "im.vector.app--third-party",
@@ -1217,7 +1255,8 @@
       "apkFileName": "Element.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/im.vector.app/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=im.vector.app"
     },
     {
       "id": "com.fsck.k9--third-party",
@@ -1257,7 +1296,8 @@
       "apkFileName": "K-9-Mail.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.fsck.k9/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.fsck.k9"
     },
     {
       "id": "org.transdroid--third-party",
@@ -1297,7 +1337,8 @@
       "apkFileName": "Transdroid.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.transdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.transdroid"
     },
     {
       "id": "org.y20k.transistor--third-party",
@@ -1337,7 +1378,8 @@
       "apkFileName": "Transistor.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.y20k.transistor/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.y20k.transistor"
     },
     {
       "id": "ch.blinkenlights.android.vanilla--third-party",
@@ -1377,7 +1419,8 @@
       "apkFileName": "Vanilla-Music.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/ch.blinkenlights.android.vanilla/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=ch.blinkenlights.android.vanilla"
     },
     {
       "id": "com.ichi2.anki--third-party",
@@ -1417,7 +1460,8 @@
       "apkFileName": "AnkiDroid.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.ichi2.anki/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.ichi2.anki"
     },
     {
       "id": "org.sufficientlysecure.keychain--third-party",
@@ -1457,7 +1501,8 @@
       "apkFileName": "OpenKeychain.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.sufficientlysecure.keychain/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.sufficientlysecure.keychain"
     },
     {
       "id": "org.openhab.habdroid--third-party",
@@ -1497,7 +1542,8 @@
       "apkFileName": "openHAB.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.openhab.habdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.openhab.habdroid"
     },
     {
       "id": "org.kiwix.kiwixmobile--third-party",
@@ -1537,7 +1583,8 @@
       "apkFileName": "Kiwix.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.kiwix.kiwixmobile/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.kiwix.kiwixmobile"
     },
     {
       "id": "com.owncloud.android--third-party",
@@ -1577,7 +1624,8 @@
       "apkFileName": "ownCloud.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.owncloud.android/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.owncloud.android"
     },
     {
       "id": "com.google.zxing.client.android--third-party",
@@ -1617,7 +1665,8 @@
       "apkFileName": "Barcode-Scanner.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.google.zxing.client.android/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.google.zxing.client.android"
     },
     {
       "id": "com.aurora.store--third-party",
@@ -1657,7 +1706,8 @@
       "apkFileName": "Aurora-Store.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.aurora.store/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.aurora.store"
     },
     {
       "id": "com.machiav3lli.fdroid--third-party",
@@ -1697,7 +1747,8 @@
       "apkFileName": "Neo-Store.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.machiav3lli.fdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.machiav3lli.fdroid"
     },
     {
       "id": "org.adaway--third-party",
@@ -1737,7 +1788,8 @@
       "apkFileName": "AdAway.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.adaway/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.adaway"
     },
     {
       "id": "org.mozilla.fennec_fdroid--third-party",
@@ -1777,7 +1829,8 @@
       "apkFileName": "Fennec-F-Droid.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.mozilla.fennec_fdroid"
     },
     {
       "id": "com.stoutner.privacybrowser.standard--third-party",
@@ -1817,7 +1870,8 @@
       "apkFileName": "Privacy-Browser.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/com.stoutner.privacybrowser.standard/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=com.stoutner.privacybrowser.standard"
     },
     {
       "id": "org.fossify.gallery--third-party",
@@ -1857,7 +1911,8 @@
       "apkFileName": "Fossify-Gallery.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.gallery/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.gallery"
     },
     {
       "id": "org.fossify.filemanager--third-party",
@@ -1897,7 +1952,8 @@
       "apkFileName": "Fossify-File-Manager.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.filemanager/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.filemanager"
     },
     {
       "id": "org.fossify.calendar--third-party",
@@ -1937,7 +1993,8 @@
       "apkFileName": "Fossify-Calendar.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.calendar/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.calendar"
     },
     {
       "id": "org.fossify.contacts--third-party",
@@ -1977,7 +2034,8 @@
       "apkFileName": "Fossify-Contacts.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.contacts/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.contacts"
     },
     {
       "id": "org.fossify.notes--third-party",
@@ -2017,7 +2075,8 @@
       "apkFileName": "Fossify-Notes.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.notes/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.notes"
     },
     {
       "id": "org.fossify.phone--third-party",
@@ -2057,7 +2116,8 @@
       "apkFileName": "Fossify-Phone.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.phone/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.phone"
     },
     {
       "id": "org.fossify.clock--third-party",
@@ -2097,7 +2157,8 @@
       "apkFileName": "Fossify-Clock.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.clock/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.clock"
     },
     {
       "id": "org.fossify.calculator--third-party",
@@ -2137,7 +2198,8 @@
       "apkFileName": "Fossify-Calculator.apk",
       "downloadProvider": "F-Droid",
       "downloadProviderPage": "https://f-droid.org/en/packages/org.fossify.calculator/",
-      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)"
+      "downloadFormat": "APK (official F-Droid repository; validated by DSX download handler)",
+      "iconUrl": "/api/icon?packageId=org.fossify.calculator"
     }
   ],
   "display": {
