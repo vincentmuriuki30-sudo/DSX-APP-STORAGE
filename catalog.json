@@ -646,7 +646,7 @@
       "listingId": "dsx-netguard-m66b",
       "name": "NetGuard",
       "appName": "NetGuard",
-      "category": "News",
+      "category": "Security",
       "description": "A simple way to block access to the internet per app",
       "developer": "M66B",
       "developerWebsite": "https://github.com/M66B/NetGuard",
