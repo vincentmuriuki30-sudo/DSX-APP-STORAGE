@@ -4607,6 +4607,35 @@
       "published": true,
       "featured": true,
       "appType": "game"
+    },
+    {
+      "id": "dsx-game-me-pou-app",
+      "listingId": "dsx-game-me-pou-app",
+      "packageId": "me.pou.app",
+      "name": "Pou",
+      "appName": "Pou",
+      "category": "Casual",
+      "description": "Take care of your own virtual pet, play mini-games and customise Pou.",
+      "developer": "Zakeh",
+      "versionName": "Latest verified APK",
+      "appSizeText": "89.3 MB",
+      "apkSizeBytes": 0,
+      "apkSizeExact": false,
+      "iconUrl": "https://cdn.aptoide.com/imgs/a/d/b/adbf4f560fc704d0b0f7067773920d47_icon.png",
+      "screenshots": [
+        "https://cdn.aptoide.com/imgs/9/2/0/9202bf9996f841b21f304b5cfbe13270_screen.png?w=325",
+        "https://cdn.aptoide.com/imgs/c/f/1/cf13fb4dfe2d3e8b9eb239924300269a_screen.png?w=325",
+        "https://cdn.aptoide.com/imgs/1/e/3/1e3a1830bb1a015989a5ba256ba37820_screen.png?w=325"
+      ],
+      "storeRating": 4.07,
+      "storeReviewCount": 3008,
+      "ratingSource": "Aptoide",
+      "sourcePageUrl": "https://pou.en.aptoide.com/app",
+      "downloadSource": "aptoide_api",
+      "downloadStatus": "awaiting-aptoide-verification",
+      "published": true,
+      "featured": true,
+      "appType": "game"
     }
   ],
   "display": {
