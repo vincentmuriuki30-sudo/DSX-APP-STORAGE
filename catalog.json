@@ -2318,9 +2318,6 @@
       "featured": true,
       "appType": "game",
       "genre": "Arcade",
-      "videoUrl": "https://www.youtube.com/watch?v=fGy-x3H-nxU",
-      "videoPosterUrl": "",
-      "videoSource": "Official Subway Surfers channel trailer",
       "candidate": true
     },
     {
@@ -2645,7 +2642,10 @@
       "featured": true,
       "appType": "game",
       "genre": "Arcade",
-      "candidate": true
+      "candidate": true,
+      "videoUrl": "https://www.youtube.com/watch?v=Y6hUTC1Edyo",
+      "videoSource": "Official Halfbrick Studios channel trailer",
+      "videoPosterUrl": ""
     },
     {
       "id": "dsx-game-com-outfit7-talkingtom",
