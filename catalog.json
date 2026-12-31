@@ -2164,7 +2164,7 @@
       "packageId": "com.fingersoft.hillclimb",
       "name": "Hill Climb Racing",
       "appName": "Hill Climb Racing",
-      "category": "Racing",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://hill-climb-racing.en.aptoide.com/app",
       "developer": "",
@@ -2181,7 +2181,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Racing"
     },
     {
       "id": "dsx-game-com-roblox-client",
@@ -2189,7 +2190,7 @@
       "packageId": "com.roblox.client",
       "name": "Roblox",
       "appName": "Roblox",
-      "category": "Adventure",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://roblox.en.aptoide.com/app",
       "developer": "",
@@ -2206,7 +2207,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Adventure"
     },
     {
       "id": "dsx-game-air-com-lunime-gachalife",
@@ -2214,7 +2216,7 @@
       "packageId": "air.com.lunime.gachalife",
       "name": "Gacha Life",
       "appName": "Gacha Life",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://gacha-life.en.aptoide.com/app",
       "developer": "",
@@ -2231,7 +2233,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-air-com-lunime-gachaclub",
@@ -2239,7 +2242,7 @@
       "packageId": "air.com.lunime.gachaclub",
       "name": "Gacha Club",
       "appName": "Gacha Club",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://gacha-club.en.aptoide.com/app",
       "developer": "",
@@ -2256,7 +2259,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-moonactive-coinmaster",
@@ -2264,7 +2268,7 @@
       "packageId": "com.moonactive.coinmaster",
       "name": "Coin Master",
       "appName": "Coin Master",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://coin-master.en.aptoide.com/app",
       "developer": "",
@@ -2281,7 +2285,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-kiloo-subwaysurf",
@@ -2289,7 +2294,7 @@
       "packageId": "com.kiloo.subwaysurf",
       "name": "Subway Surfers",
       "appName": "Subway Surfers",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://subway-surfers.en.aptoide.com/app",
       "developer": "",
@@ -2306,7 +2311,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-axlebolt-standoff2",
@@ -2314,7 +2320,7 @@
       "packageId": "com.axlebolt.standoff2",
       "name": "Standoff 2",
       "appName": "Standoff 2",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://standoff-2.en.aptoide.com/app",
       "developer": "",
@@ -2331,7 +2337,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-gameloft-android-anmp-gloftgghm",
@@ -2339,7 +2346,7 @@
       "packageId": "com.gameloft.android.ANMP.GloftGGHM",
       "name": "Gangstar Vegas: World of Crime",
       "appName": "Gangstar Vegas: World of Crime",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://gangstar-vegas-world-of-crime.en.aptoide.com/app",
       "developer": "",
@@ -2356,7 +2363,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-kabam-marvelbattle",
@@ -2364,7 +2372,7 @@
       "packageId": "com.kabam.marvelbattle",
       "name": "Marvel Contest of Champions",
       "appName": "Marvel Contest of Champions",
-      "category": "Fighting",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://marvel-contest-of-champions.en.aptoide.com/app",
       "developer": "",
@@ -2381,7 +2389,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Fighting"
     },
     {
       "id": "dsx-game-com-teamterrible-babyinyellow",
@@ -2389,7 +2398,7 @@
       "packageId": "com.TeamTerrible.BabyInYellow",
       "name": "The Baby in Yellow",
       "appName": "The Baby in Yellow",
-      "category": "Horror",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://the-baby-in-yellow.en.aptoide.com/app",
       "developer": "",
@@ -2406,7 +2415,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Horror"
     },
     {
       "id": "dsx-game-com-gameloft-android-anmp-glofta9hm",
@@ -2414,7 +2424,7 @@
       "packageId": "com.gameloft.android.ANMP.GloftA9HM",
       "name": "Asphalt Legends - Racing Game",
       "appName": "Asphalt Legends - Racing Game",
-      "category": "Racing",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://asphalt-legends-racing-game.en.aptoide.com/app",
       "developer": "",
@@ -2431,7 +2441,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Racing"
     },
     {
       "id": "dsx-game-com-igg-android-lordsmobile",
@@ -2439,7 +2450,7 @@
       "packageId": "com.igg.android.lordsmobile",
       "name": "Lords Mobile: Kingdom Wars",
       "appName": "Lords Mobile: Kingdom Wars",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://lords-mobile-kingdom-wars.en.aptoide.com/app",
       "developer": "",
@@ -2456,7 +2467,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-tap4fun-ape-gplay",
@@ -2464,7 +2476,7 @@
       "packageId": "com.tap4fun.ape.gplay",
       "name": "Age of Apes",
       "appName": "Age of Apes",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://age-of-apes-tap4fun-hongkong-limited.en.aptoide.com/app",
       "developer": "",
@@ -2481,7 +2493,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-seriously-bestfiends",
@@ -2489,7 +2502,7 @@
       "packageId": "com.Seriously.BestFiends",
       "name": "Best Fiends - Match 3 Puzzles",
       "appName": "Best Fiends - Match 3 Puzzles",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://best-fiends-match-3-puzzles.en.aptoide.com/app",
       "developer": "",
@@ -2506,7 +2519,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-bandagames-mpuzzle-gp",
@@ -2514,7 +2528,7 @@
       "packageId": "com.bandagames.mpuzzle.gp",
       "name": "Magic Jigsaw Puzzles - Games HD",
       "appName": "Magic Jigsaw Puzzles - Games HD",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://magic-jigsaw-puzzlesgames-hd.en.aptoide.com/app",
       "developer": "",
@@ -2531,7 +2545,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-zombie-survival-craft-z",
@@ -2539,7 +2554,7 @@
       "packageId": "zombie.survival.craft.z",
       "name": "Last Day on Earth: Survival",
       "appName": "Last Day on Earth: Survival",
-      "category": "Survival",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://last-day-on-earth-survival.en.aptoide.com/app",
       "developer": "",
@@ -2556,7 +2571,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Survival"
     },
     {
       "id": "dsx-game-com-skgames-trafficrider",
@@ -2564,7 +2580,7 @@
       "packageId": "com.skgames.trafficrider",
       "name": "Traffic Rider",
       "appName": "Traffic Rider",
-      "category": "Racing",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://traffic-rider.en.aptoide.com/app",
       "developer": "",
@@ -2581,7 +2597,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Racing"
     },
     {
       "id": "dsx-game-com-halfbrick-fruitninjafree",
@@ -2589,7 +2606,7 @@
       "packageId": "com.halfbrick.fruitninjafree",
       "name": "Fruit Ninja",
       "appName": "Fruit Ninja",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://fruit-ninja.en.aptoide.com/app",
       "developer": "",
@@ -2606,7 +2623,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-outfit7-talkingtom",
@@ -2614,7 +2632,7 @@
       "packageId": "com.outfit7.talkingtom",
       "name": "Talking Tom Cat",
       "appName": "Talking Tom Cat",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://talking-tom-cat.en.aptoide.com/app",
       "developer": "",
@@ -2631,7 +2649,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-halfbrick-jetpackjoyride",
@@ -2639,7 +2658,7 @@
       "packageId": "com.halfbrick.jetpackjoyride",
       "name": "Jetpack Joyride",
       "appName": "Jetpack Joyride",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://jetpack-joyride.en.aptoide.com/app",
       "developer": "",
@@ -2656,7 +2675,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-zeptolab-ctr-ads",
@@ -2664,7 +2684,7 @@
       "packageId": "com.zeptolab.ctr.ads",
       "name": "Cut the Rope",
       "appName": "Cut the Rope",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://cut-the-rope.en.aptoide.com/app",
       "developer": "",
@@ -2681,7 +2701,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-socialpoint-dragoncity",
@@ -2689,7 +2710,7 @@
       "packageId": "com.socialpoint.DragonCity",
       "name": "Dragon City",
       "appName": "Dragon City",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://dragon-city-mobile-adventure.en.aptoide.com/app",
       "developer": "",
@@ -2706,7 +2727,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-fungames-battletanksbeta",
@@ -2714,7 +2736,7 @@
       "packageId": "com.fungames.battletanksbeta",
       "name": "War Machines: Tanks Battle Game",
       "appName": "War Machines: Tanks Battle Game",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://war-machines-tanks-battle-game.en.aptoide.com/app",
       "developer": "",
@@ -2731,7 +2753,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-playrix-fishdomdd-gplay",
@@ -2739,7 +2762,7 @@
       "packageId": "com.playrix.fishdomdd.gplay",
       "name": "Fishdom",
       "appName": "Fishdom",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://fishdom.en.aptoide.com/app",
       "developer": "",
@@ -2756,7 +2779,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-dreamgames-royalmatch",
@@ -2764,7 +2788,7 @@
       "packageId": "com.dreamgames.royalmatch",
       "name": "Royal Match",
       "appName": "Royal Match",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://royal-match.en.aptoide.com/app",
       "developer": "",
@@ -2781,7 +2805,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-alien-shooter-galaxy-attack",
@@ -2789,7 +2814,7 @@
       "packageId": "com.alien.shooter.galaxy.attack",
       "name": "Galaxy Attack: Shooting Game",
       "appName": "Galaxy Attack: Shooting Game",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://galaxy-attack-shooting-game.en.aptoide.com/app",
       "developer": "",
@@ -2806,7 +2831,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-net-wargaming-wot-blitz",
@@ -2814,7 +2840,7 @@
       "packageId": "net.wargaming.wot.blitz",
       "name": "World of Tanks Blitz",
       "appName": "World of Tanks Blitz",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://world-of-tanks-blitz.en.aptoide.com/app",
       "developer": "",
@@ -2831,7 +2857,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-tfgco-games-sports-free-tennis-clash",
@@ -2839,7 +2866,7 @@
       "packageId": "com.tfgco.games.sports.free.tennis.clash",
       "name": "Tennis Clash",
       "appName": "Tennis Clash",
-      "category": "Sports",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://tennis-clash-multiplayer-game.en.aptoide.com/app",
       "developer": "",
@@ -2856,7 +2883,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Sports"
     },
     {
       "id": "dsx-game-com-gamedevltd-wwh",
@@ -2864,7 +2892,7 @@
       "packageId": "com.gamedevltd.wwh",
       "name": "World War Heroes",
       "appName": "World War Heroes",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://world-war-heroes-ww2-pvp-fps.en.aptoide.com/app",
       "developer": "",
@@ -2881,7 +2909,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-wb-goog-mkx",
@@ -2889,7 +2918,7 @@
       "packageId": "com.wb.goog.mkx",
       "name": "Mortal Kombat",
       "appName": "Mortal Kombat",
-      "category": "Fighting",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://mortal-kombat.en.aptoide.com/app",
       "developer": "",
@@ -2906,7 +2935,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Fighting"
     },
     {
       "id": "dsx-game-com-gameloft-android-anmp-gloftf2hm",
@@ -2914,7 +2944,7 @@
       "packageId": "com.gameloft.android.ANMP.GloftF2HM",
       "name": "Sniper Fury",
       "appName": "Sniper Fury",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://sniper-fury-fps-shooting-game.en.aptoide.com/app",
       "developer": "",
@@ -2931,7 +2961,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-gamedevltd-modernstrike",
@@ -2939,7 +2970,7 @@
       "packageId": "com.gamedevltd.modernstrike",
       "name": "Modern Strike Online",
       "appName": "Modern Strike Online",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://modern-strike-online-war-fps.en.aptoide.com/app",
       "developer": "",
@@ -2956,7 +2987,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-wildlife-games-battle-royale-free-zooba",
@@ -2964,7 +2996,7 @@
       "packageId": "com.wildlife.games.battle.royale.free.zooba",
       "name": "Zooba",
       "appName": "Zooba",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://zooba-fun-battle-royale-games.en.aptoide.com/app",
       "developer": "",
@@ -2981,7 +3013,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-easybrain-art-puzzle",
@@ -2989,7 +3022,7 @@
       "packageId": "com.easybrain.art.puzzle",
       "name": "Art Puzzle",
       "appName": "Art Puzzle",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://art-puzzle-puzzle-games.en.aptoide.com/app",
       "developer": "",
@@ -3006,7 +3039,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-halfbrick-dantheman",
@@ -3014,7 +3048,7 @@
       "packageId": "com.halfbrick.dantheman",
       "name": "Dan the Man",
       "appName": "Dan the Man",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://dan-the-man-action-platformer.en.aptoide.com/app",
       "developer": "",
@@ -3031,7 +3065,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-gameloft-android-anmp-gloftdml",
@@ -3039,7 +3074,7 @@
       "packageId": "com.gameloft.android.ANMP.GloftDML",
       "name": "Dragon Mania Legends",
       "appName": "Dragon Mania Legends",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://dragon-mania-legends.en.aptoide.com/app",
       "developer": "",
@@ -3056,7 +3091,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-easybrain-block-puzzle-games",
@@ -3064,7 +3100,7 @@
       "packageId": "com.easybrain.block.puzzle.games",
       "name": "Blockudoku",
       "appName": "Blockudoku",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://blockudoku-block-puzzle-game.en.aptoide.com/app",
       "developer": "",
@@ -3081,7 +3117,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-vizorapps-klondike",
@@ -3089,7 +3126,7 @@
       "packageId": "com.vizorapps.klondike",
       "name": "Klondike Adventures: Farm Game",
       "appName": "Klondike Adventures: Farm Game",
-      "category": "Simulation",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://klondike-adventures-farm-game.en.aptoide.com/app",
       "developer": "",
@@ -3106,7 +3143,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Simulation"
     },
     {
       "id": "dsx-game-com-critical-strike2",
@@ -3114,7 +3152,7 @@
       "packageId": "com.critical.strike2",
       "name": "Critical Strike CS: Online FPS",
       "appName": "Critical Strike CS: Online FPS",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://critical-strike-cs-online-fps.en.aptoide.com/app",
       "developer": "",
@@ -3131,7 +3169,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-gameloft-android-anmp-gloftdyhm",
@@ -3139,7 +3178,7 @@
       "packageId": "com.gameloft.android.ANMP.GloftDYHM",
       "name": "Disney Magic Kingdoms",
       "appName": "Disney Magic Kingdoms",
-      "category": "Simulation",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://disney-magic-kingdoms.en.aptoide.com/app",
       "developer": "",
@@ -3156,7 +3195,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Simulation"
     },
     {
       "id": "dsx-game-com-easybrain-sudoku-android",
@@ -3164,7 +3204,7 @@
       "packageId": "com.easybrain.sudoku.android",
       "name": "Sudoku.com",
       "appName": "Sudoku.com",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://sudoku-com-sudoku-puzzle.en.aptoide.com/app",
       "developer": "",
@@ -3181,7 +3221,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-gameloft-android-anmp-gloftpohm",
@@ -3189,7 +3230,7 @@
       "packageId": "com.gameloft.android.ANMP.GloftPOHM",
       "name": "My Little Pony: Magic Princess",
       "appName": "My Little Pony: Magic Princess",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://my-little-pony-magic-princess.en.aptoide.com/app",
       "developer": "",
@@ -3206,7 +3247,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-socialpoint-monsterlegends",
@@ -3214,7 +3256,7 @@
       "packageId": "com.socialpoint.MonsterLegends",
       "name": "Monster Legends",
       "appName": "Monster Legends",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://monster-legends-mobile-rpg.en.aptoide.com/app",
       "developer": "",
@@ -3231,7 +3273,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-tinyco-potter",
@@ -3239,7 +3282,7 @@
       "packageId": "com.tinyco.potter",
       "name": "Harry Potter: Hogwarts Mystery",
       "appName": "Harry Potter: Hogwarts Mystery",
-      "category": "Adventure",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://harry-potter-hogwarts-mystery.en.aptoide.com/app",
       "developer": "",
@@ -3256,7 +3299,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Adventure"
     },
     {
       "id": "dsx-game-com-tinybuildgames-helloneighbor",
@@ -3264,7 +3308,7 @@
       "packageId": "com.tinybuildgames.helloneighbor",
       "name": "Hello Neighbor",
       "appName": "Hello Neighbor",
-      "category": "Horror",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://hello-neighbor.en.aptoide.com/app",
       "developer": "",
@@ -3281,7 +3325,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Horror"
     },
     {
       "id": "dsx-game-com-naturalmotion-customstreetracer2",
@@ -3289,7 +3334,7 @@
       "packageId": "com.naturalmotion.customstreetracer2",
       "name": "CSR 2: Realistic Drag Racing",
       "appName": "CSR 2: Realistic Drag Racing",
-      "category": "Racing",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://csr-2-realistic-drag-racing.en.aptoide.com/app",
       "developer": "",
@@ -3306,7 +3351,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Racing"
     },
     {
       "id": "dsx-game-com-easybrain-number-puzzle",
@@ -3314,7 +3360,7 @@
       "packageId": "com.easybrain.number.puzzle",
       "name": "Number Match",
       "appName": "Number Match",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://number-match-number-games.en.aptoide.com/app",
       "developer": "",
@@ -3331,7 +3377,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-smallgiantgames-empires",
@@ -3339,7 +3386,7 @@
       "packageId": "com.smallgiantgames.empires",
       "name": "Empires & Puzzles",
       "appName": "Empires & Puzzles",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://empires-puzzles-match-3-rpg.en.aptoide.com/app",
       "developer": "",
@@ -3356,7 +3403,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-zynga-farmville2countryescape",
@@ -3364,7 +3412,7 @@
       "packageId": "com.zynga.FarmVille2CountryEscape",
       "name": "FarmVille 2: Country Escape",
       "appName": "FarmVille 2: Country Escape",
-      "category": "Simulation",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://farmville-2-country-escape.en.aptoide.com/app",
       "developer": "",
@@ -3381,7 +3429,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Simulation"
     },
     {
       "id": "dsx-game-com-wooga-junes-journey-hidden-object-mystery-game",
@@ -3389,7 +3438,7 @@
       "packageId": "com.wooga.junes_journey_hidden_object_mystery_game",
       "name": "June's Journey",
       "appName": "June's Journey",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://june-s-journey-hidden-objects.en.aptoide.com/app",
       "developer": "",
@@ -3406,7 +3455,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-ligames-skyfighters",
@@ -3414,7 +3464,7 @@
       "packageId": "com.ligames.skyfighters",
       "name": "Sky Warriors",
       "appName": "Sky Warriors",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://sky-warriors-airplane-games.en.aptoide.com/app",
       "developer": "",
@@ -3431,7 +3481,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-camelgames-aoz",
@@ -3439,7 +3490,7 @@
       "packageId": "com.camelgames.aoz",
       "name": "Frost & Flame: King of Avalon",
       "appName": "Frost & Flame: King of Avalon",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://frost-flame-king-of-avalon.en.aptoide.com/app",
       "developer": "",
@@ -3456,7 +3507,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-diandian-gog",
@@ -3464,7 +3516,7 @@
       "packageId": "com.diandian.gog",
       "name": "Guns of Glory: Lost Island",
       "appName": "Guns of Glory: Lost Island",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://guns-of-glory-lost-island-funplus-international-ag.en.aptoide.com/app",
       "developer": "",
@@ -3481,7 +3533,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-easybrain-nonogram",
@@ -3489,7 +3542,7 @@
       "packageId": "com.easybrain.nonogram",
       "name": "Nonogram.com",
       "appName": "Nonogram.com",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://nonogram-com-puzzle-games.en.aptoide.com/app",
       "developer": "",
@@ -3506,7 +3559,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-scorewarrior-totalbattle",
@@ -3514,7 +3568,7 @@
       "packageId": "com.scorewarrior.totalbattle",
       "name": "Total Battle",
       "appName": "Total Battle",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://total-battle-strategy-games.en.aptoide.com/app",
       "developer": "",
@@ -3531,7 +3585,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-brightstar-solitaire",
@@ -3539,7 +3594,7 @@
       "packageId": "com.brightstar.solitaire",
       "name": "Solitaire Grand Harvest",
       "appName": "Solitaire Grand Harvest",
-      "category": "Card",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://solitaire-grand-harvest.en.aptoide.com/app",
       "developer": "",
@@ -3556,7 +3611,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Card"
     },
     {
       "id": "dsx-game-com-superplay-dicedreams",
@@ -3564,7 +3620,7 @@
       "packageId": "com.superplay.dicedreams",
       "name": "Dice Dreams",
       "appName": "Dice Dreams",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://dice-dreams.en.aptoide.com/app",
       "developer": "",
@@ -3581,7 +3637,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-star-union-planetant",
@@ -3589,7 +3646,7 @@
       "packageId": "com.star.union.planetant",
       "name": "The Ants: Underground Kingdom",
       "appName": "The Ants: Underground Kingdom",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://the-ants-underground-kingdom-starfortune-interactive-entertainm.en.aptoide.com/app",
       "developer": "",
@@ -3606,7 +3663,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-gramgames-mergedragons",
@@ -3614,7 +3672,7 @@
       "packageId": "com.gramgames.mergedragons",
       "name": "Merge Dragons!",
       "appName": "Merge Dragons!",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://merge-dragons.en.aptoide.com/app",
       "developer": "",
@@ -3631,7 +3689,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-candywriter-bitlife",
@@ -3639,7 +3698,7 @@
       "packageId": "com.candywriter.bitlife",
       "name": "BitLife - Life Simulator",
       "appName": "BitLife - Life Simulator",
-      "category": "Simulation",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://bitlife-life-simulator.en.aptoide.com/app",
       "developer": "",
@@ -3656,7 +3715,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Simulation"
     },
     {
       "id": "dsx-game-com-frogmind-badland",
@@ -3664,7 +3724,7 @@
       "packageId": "com.frogmind.badland",
       "name": "BADLAND",
       "appName": "BADLAND",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://badland.en.aptoide.com/app",
       "developer": "",
@@ -3681,7 +3741,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-bitmango-go-wordcookies",
@@ -3689,7 +3750,7 @@
       "packageId": "com.bitmango.go.wordcookies",
       "name": "Word Cookies!",
       "appName": "Word Cookies!",
-      "category": "Word",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://word-cookies.en.aptoide.com/app",
       "developer": "",
@@ -3706,7 +3767,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Word"
     },
     {
       "id": "dsx-game-com-reliancegames-wwe",
@@ -3714,7 +3776,7 @@
       "packageId": "com.reliancegames.wwe",
       "name": "WWE Mayhem",
       "appName": "WWE Mayhem",
-      "category": "Sports",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://wwe-mayhem.en.aptoide.com/app",
       "developer": "",
@@ -3731,7 +3793,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Sports"
     },
     {
       "id": "dsx-game-com-pixelfederation-ts2",
@@ -3739,7 +3802,7 @@
       "packageId": "com.pixelfederation.ts2",
       "name": "Train Station 2",
       "appName": "Train Station 2",
-      "category": "Simulation",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://train-station-2-tycoon-games.en.aptoide.com/app",
       "developer": "",
@@ -3756,7 +3819,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Simulation"
     },
     {
       "id": "dsx-game-com-hutchgames-hotwheels",
@@ -3764,7 +3828,7 @@
       "packageId": "com.hutchgames.hotwheels",
       "name": "Top Drives",
       "appName": "Top Drives",
-      "category": "Racing",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://top-drives-car-race-battles.en.aptoide.com/app",
       "developer": "",
@@ -3781,7 +3845,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Racing"
     },
     {
       "id": "dsx-game-com-zynga-words",
@@ -3789,7 +3854,7 @@
       "packageId": "com.zynga.words",
       "name": "Words With Friends",
       "appName": "Words With Friends",
-      "category": "Word",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://words-with-friends-word-game.en.aptoide.com/app",
       "developer": "",
@@ -3806,7 +3871,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Word"
     },
     {
       "id": "dsx-game-com-global-ztmslg",
@@ -3814,7 +3880,7 @@
       "packageId": "com.global.ztmslg",
       "name": "Puzzles & Survival",
       "appName": "Puzzles & Survival",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://puzzles-survival.en.aptoide.com/app",
       "developer": "",
@@ -3831,7 +3897,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-puzzle-bubble-pop-origin",
@@ -3839,7 +3906,7 @@
       "packageId": "com.puzzle.bubble.pop.origin",
       "name": "Bubble Pop Origin",
       "appName": "Bubble Pop Origin",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://bubble-pop-origin-puzzle-game.en.aptoide.com/app",
       "developer": "",
@@ -3856,7 +3923,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-ludo-king",
@@ -3864,7 +3932,7 @@
       "packageId": "com.ludo.king",
       "name": "Ludo King",
       "appName": "Ludo King",
-      "category": "Board",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://ludo-king.en.aptoide.com/app",
       "developer": "",
@@ -3881,7 +3949,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Board"
     },
     {
       "id": "dsx-game-com-miniclip-carrom",
@@ -3889,7 +3958,7 @@
       "packageId": "com.miniclip.carrom",
       "name": "Carrom Pool",
       "appName": "Carrom Pool",
-      "category": "Board",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://carrom-pool.en.aptoide.com/app",
       "developer": "",
@@ -3906,7 +3975,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Board"
     },
     {
       "id": "dsx-game-com-miniclip-basketballstars",
@@ -3914,7 +3984,7 @@
       "packageId": "com.miniclip.basketballstars",
       "name": "Basketball Stars",
       "appName": "Basketball Stars",
-      "category": "Sports",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://basketball-stars.en.aptoide.com/app",
       "developer": "",
@@ -3931,7 +4001,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Sports"
     },
     {
       "id": "dsx-game-com-miniclip-bowmasters",
@@ -3939,7 +4010,7 @@
       "packageId": "com.miniclip.bowmasters",
       "name": "Bowmasters",
       "appName": "Bowmasters",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://bowmasters.en.aptoide.com/app",
       "developer": "",
@@ -3956,7 +4027,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-fungames-sniper3d",
@@ -3964,7 +4036,7 @@
       "packageId": "com.fungames.sniper3d",
       "name": "Sniper 3D",
       "appName": "Sniper 3D",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://sniper-3dgun-shooting-games.en.aptoide.com/app",
       "developer": "",
@@ -3981,7 +4053,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-madfingergames-deadtrigger2",
@@ -3989,7 +4062,7 @@
       "packageId": "com.madfingergames.deadtrigger2",
       "name": "Dead Trigger 2",
       "appName": "Dead Trigger 2",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://dead-trigger-2.en.aptoide.com/app",
       "developer": "",
@@ -4006,7 +4079,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-pikpok-dr2-play",
@@ -4014,7 +4088,7 @@
       "packageId": "com.pikpok.dr2.play",
       "name": "Into the Dead 2",
       "appName": "Into the Dead 2",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://into-the-dead-2.en.aptoide.com/app",
       "developer": "",
@@ -4031,7 +4105,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-net-mobigame-zombietsunami",
@@ -4039,7 +4114,7 @@
       "packageId": "net.mobigame.zombietsunami",
       "name": "Zombie Tsunami",
       "appName": "Zombie Tsunami",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://zombie-tsunami.en.aptoide.com/app",
       "developer": "",
@@ -4056,7 +4131,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-fgol-hungrysharkevolution",
@@ -4064,7 +4140,7 @@
       "packageId": "com.fgol.HungrySharkEvolution",
       "name": "Hungry Shark Evolution",
       "appName": "Hungry Shark Evolution",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://hungry-shark-evolution.en.aptoide.com/app",
       "developer": "",
@@ -4081,7 +4157,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-ubisoft-hungrysharkworld",
@@ -4089,7 +4166,7 @@
       "packageId": "com.ubisoft.hungrysharkworld",
       "name": "Hungry Shark World",
       "appName": "Hungry Shark World",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://hungry-shark-world.en.aptoide.com/app",
       "developer": "",
@@ -4106,7 +4183,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-habby-archero",
@@ -4114,7 +4192,7 @@
       "packageId": "com.habby.archero",
       "name": "Archero",
       "appName": "Archero",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://archero.en.aptoide.com/app",
       "developer": "",
@@ -4131,7 +4209,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-dxx-firenow",
@@ -4139,7 +4218,7 @@
       "packageId": "com.dxx.firenow",
       "name": "Survivor.io",
       "appName": "Survivor.io",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://survivor-io.en.aptoide.com/app",
       "developer": "",
@@ -4156,7 +4235,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-poncle-vampiresurvivors",
@@ -4164,7 +4244,7 @@
       "packageId": "com.poncle.vampiresurvivors",
       "name": "Vampire Survivors",
       "appName": "Vampire Survivors",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://vampire-survivors.en.aptoide.com/app",
       "developer": "",
@@ -4181,7 +4261,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-sega-sonicdash",
@@ -4189,7 +4270,7 @@
       "packageId": "com.sega.sonicdash",
       "name": "Sonic Dash",
       "appName": "Sonic Dash",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://sonic-dash.en.aptoide.com/app",
       "developer": "",
@@ -4206,7 +4287,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-yodo1-crossyroad",
@@ -4214,7 +4296,7 @@
       "packageId": "com.yodo1.crossyroad",
       "name": "Crossy Road",
       "appName": "Crossy Road",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://crossy-road.en.aptoide.com/app",
       "developer": "",
@@ -4231,7 +4313,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-cmplay-tiles2",
@@ -4239,7 +4322,7 @@
       "packageId": "com.cmplay.tiles2",
       "name": "Piano Tiles 2",
       "appName": "Piano Tiles 2",
-      "category": "Music",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://piano-tiles-2.en.aptoide.com/app",
       "developer": "",
@@ -4256,7 +4339,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Music"
     },
     {
       "id": "dsx-game-com-youmusic-magictiles",
@@ -4264,7 +4348,7 @@
       "packageId": "com.youmusic.magictiles",
       "name": "Magic Tiles 3",
       "appName": "Magic Tiles 3",
-      "category": "Music",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://magic-tiles-3.en.aptoide.com/app",
       "developer": "",
@@ -4281,7 +4365,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Music"
     },
     {
       "id": "dsx-game-com-h8games-helixjump",
@@ -4289,7 +4374,7 @@
       "packageId": "com.h8games.helixjump",
       "name": "Helix Jump",
       "appName": "Helix Jump",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://helix-jump.en.aptoide.com/app",
       "developer": "",
@@ -4306,7 +4391,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-playrix-gardenscapes",
@@ -4314,7 +4400,7 @@
       "packageId": "com.playrix.gardenscapes",
       "name": "Gardenscapes",
       "appName": "Gardenscapes",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://gardenscapes.en.aptoide.com/app",
       "developer": "",
@@ -4331,7 +4417,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-playrix-homescapes",
@@ -4339,7 +4426,7 @@
       "packageId": "com.playrix.homescapes",
       "name": "Homescapes",
       "appName": "Homescapes",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://homescapes.en.aptoide.com/app",
       "developer": "",
@@ -4356,7 +4443,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-playrix-township",
@@ -4364,7 +4452,7 @@
       "packageId": "com.playrix.township",
       "name": "Township",
       "appName": "Township",
-      "category": "Simulation",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://township.en.aptoide.com/app",
       "developer": "",
@@ -4381,7 +4469,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Simulation"
     },
     {
       "id": "dsx-game-com-king-candycrushsaga",
@@ -4389,7 +4478,7 @@
       "packageId": "com.king.candycrushsaga",
       "name": "Candy Crush Saga",
       "appName": "Candy Crush Saga",
-      "category": "Puzzle",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://candy-crush-saga.en.aptoide.com/app",
       "developer": "",
@@ -4406,7 +4495,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Puzzle"
     },
     {
       "id": "dsx-game-com-supercell-clashroyale",
@@ -4414,7 +4504,7 @@
       "packageId": "com.supercell.clashroyale",
       "name": "Clash Royale",
       "appName": "Clash Royale",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://clash-royale.en.aptoide.com/app",
       "developer": "",
@@ -4431,7 +4521,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-supercell-clashofclans",
@@ -4439,7 +4530,7 @@
       "packageId": "com.supercell.clashofclans",
       "name": "Clash of Clans",
       "appName": "Clash of Clans",
-      "category": "Strategy",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://clash-of-clans.en.aptoide.com/app",
       "developer": "",
@@ -4456,7 +4547,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Strategy"
     },
     {
       "id": "dsx-game-com-supercell-brawlstars",
@@ -4464,7 +4556,7 @@
       "packageId": "com.supercell.brawlstars",
       "name": "Brawl Stars",
       "appName": "Brawl Stars",
-      "category": "Action",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://brawl-stars.en.aptoide.com/app",
       "developer": "",
@@ -4481,7 +4573,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Action"
     },
     {
       "id": "dsx-game-com-miniclip-eightballpool",
@@ -4489,7 +4582,7 @@
       "packageId": "com.miniclip.eightballpool",
       "name": "8 Ball Pool",
       "appName": "8 Ball Pool",
-      "category": "Sports",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://8-ball-pool.en.aptoide.com/app",
       "developer": "",
@@ -4506,7 +4599,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Sports"
     },
     {
       "id": "dsx-game-com-imangi-templerun2",
@@ -4514,7 +4608,7 @@
       "packageId": "com.imangi.templerun2",
       "name": "Temple Run 2",
       "appName": "Temple Run 2",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://temple-run-2.en.aptoide.com/app",
       "developer": "",
@@ -4531,7 +4625,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-com-outfit7-mytalkingtom2",
@@ -4539,7 +4634,7 @@
       "packageId": "com.outfit7.mytalkingtom2",
       "name": "My Talking Tom 2",
       "appName": "My Talking Tom 2",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://my-talking-tom-2.en.aptoide.com/app",
       "developer": "",
@@ -4556,7 +4651,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-outfit7-mytalkingangelafree",
@@ -4564,7 +4660,7 @@
       "packageId": "com.outfit7.mytalkingangelafree",
       "name": "My Talking Angela",
       "appName": "My Talking Angela",
-      "category": "Casual",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://my-talking-angela.en.aptoide.com/app",
       "developer": "",
@@ -4581,7 +4677,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     },
     {
       "id": "dsx-game-com-outfit7-talkingtomgoldrun",
@@ -4589,7 +4686,7 @@
       "packageId": "com.outfit7.talkingtomgoldrun",
       "name": "Talking Tom Gold Run",
       "appName": "Talking Tom Gold Run",
-      "category": "Arcade",
+      "category": "Games",
       "description": "Aptoide catalogue candidate. DSX publishes this game only when Aptoide returns a trusted, standalone APK.",
       "sourcePageUrl": "https://talking-tom-gold-run.en.aptoide.com/app",
       "developer": "",
@@ -4606,7 +4703,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Arcade"
     },
     {
       "id": "dsx-game-me-pou-app",
@@ -4614,7 +4712,7 @@
       "packageId": "me.pou.app",
       "name": "Pou",
       "appName": "Pou",
-      "category": "Casual",
+      "category": "Games",
       "description": "Take care of your own virtual pet, play mini-games and customise Pou.",
       "developer": "Zakeh",
       "versionName": "Latest verified APK",
@@ -4635,7 +4733,8 @@
       "downloadStatus": "awaiting-aptoide-verification",
       "published": true,
       "featured": true,
-      "appType": "game"
+      "appType": "game",
+      "genre": "Casual"
     }
   ],
   "display": {
