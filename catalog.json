@@ -2157,6 +2157,33 @@
       "downloadStatus": "verified-developer-github-release-apk",
       "apkFileName": "FoodExpirationDates-2.13-foss.apk",
       "featured": false
+    },
+    {
+      "id": "dsx-apkmirror-pou-test",
+      "listingId": "dsx-apkmirror-pou-test",
+      "packageId": "me.pou.app",
+      "name": "Pou (download test)",
+      "appName": "Pou",
+      "category": "Games",
+      "description": "Temporary hidden source-validation record; not published.",
+      "developer": "Zakeh",
+      "developerWebsite": "https://help.pou.me/",
+      "sourceUrl": "https://www.apkmirror.com/apk/zakeh-ltd/pou/pou-1-4-138-release/pou-1-4-138-android-apk-download/",
+      "downloadUrl": "https://www.apkmirror.com/apk/zakeh-ltd/pou/pou-1-4-138-release/pou-1-4-138-android-apk-download/",
+      "downloadSource": "apkmirror",
+      "downloadStatus": "source-validation-pending",
+      "versionName": "1.4.138",
+      "version": "1.4.138",
+      "versionCode": 287,
+      "apkSizeBytes": 91281678,
+      "apkFileName": "Pou-1.4.138.apk",
+      "iconUrl": "",
+      "screenshots": [],
+      "storeRating": null,
+      "storeReviewCount": null,
+      "published": false,
+      "status": "source_test",
+      "appType": "game"
     }
   ],
   "display": {
