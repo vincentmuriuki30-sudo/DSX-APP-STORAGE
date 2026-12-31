@@ -2318,7 +2318,10 @@
       "featured": true,
       "appType": "game",
       "genre": "Arcade",
-      "candidate": true
+      "candidate": true,
+      "videoUrl": "https://www.youtube.com/watch?v=tYysQOHTimo",
+      "videoSource": "Official Kiloo Games / SYBO launch trailer",
+      "videoPosterUrl": ""
     },
     {
       "id": "dsx-game-com-axlebolt-standoff2",
@@ -2644,7 +2647,7 @@
       "genre": "Arcade",
       "candidate": true,
       "videoUrl": "https://www.youtube.com/watch?v=Y6hUTC1Edyo",
-      "videoSource": "Official Halfbrick Studios channel trailer",
+      "videoSource": "Official Halfbrick Studios trailer",
       "videoPosterUrl": ""
     },
     {
