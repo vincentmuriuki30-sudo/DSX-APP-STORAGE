@@ -2183,7 +2183,10 @@
       "featured": true,
       "appType": "game",
       "genre": "Racing",
-      "candidate": true
+      "candidate": true,
+      "videoUrl": "https://www.youtube.com/watch?v=G1H0f4Um5IQ",
+      "videoSource": "Official Fingersoft channel video",
+      "videoPosterUrl": ""
     },
     {
       "id": "dsx-game-com-roblox-client",
