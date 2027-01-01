@@ -2716,6 +2716,41 @@
         "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/b.png",
         "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/c.png"
       ]
+    },
+    {
+      "id": "com.unciv.app--game",
+      "listingId": "com.unciv.app--game",
+      "packageId": "com.unciv.app",
+      "name": "Unciv",
+      "appName": "Unciv",
+      "category": "Strategy",
+      "description": "An open-source, moddable turn-based 4X strategy game inspired by classic civilization-building games.",
+      "developer": "Yair Morgenstern",
+      "developerWebsite": "https://github.com/yairm210/Unciv",
+      "githubRepo": "yairm210/Unciv",
+      "sourceType": "github-release",
+      "releaseTag": "5.0.12",
+      "releaseAssetName": "Unciv-signed.apk",
+      "releaseAssetVerified": true,
+      "downloadSource": "github_release",
+      "downloadUrl": "https://github.com/yairm210/Unciv/releases/download/5.0.12/Unciv-signed.apk",
+      "apkFileName": "Unciv-5.0.12.apk",
+      "apkSizeBytes": 27756833,
+      "apkSha256": "d760d3e37acb4f636e76e93cbead7a57dfba2ebe2568d478c37eaa5c64a3f4b9",
+      "license": "MPL-2.0",
+      "versionName": "5.0.12",
+      "screenshots": [
+        "https://raw.githubusercontent.com/yairm210/Unciv/master/extraImages/GithubPreviewImage.jpg"
+      ],
+      "appType": "game",
+      "published": true,
+      "status": "published",
+      "tags": [
+        "Strategy",
+        "4X",
+        "Turn-based",
+        "Moddable"
+      ]
     }
   ],
   "display": {
