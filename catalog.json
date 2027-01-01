@@ -2951,6 +2951,43 @@
         "Strategy",
         "Multiplayer"
       ]
+    },
+    {
+      "id": "com.sopaapp--game",
+      "listingId": "com.sopaapp--game",
+      "packageId": "com.sopaapp",
+      "name": "SOPA",
+      "appName": "SOPA",
+      "category": "Puzzle",
+      "description": "Connect both gates on a 4×4 board by sliding rows and columns, using every pipe. Includes 100 levels, a daily puzzle and a timed blitz mode.",
+      "developer": "David Schilling",
+      "developerWebsite": "https://sopaapp.com",
+      "githubRepo": "djschilling/sopa",
+      "sourceType": "github-release",
+      "releaseTag": "v2.2.1",
+      "releaseAssetName": "app-release.apk",
+      "releaseAssetVerified": true,
+      "downloadSource": "github_release",
+      "downloadUrl": "https://github.com/djschilling/sopa/releases/download/v2.2.1/app-release.apk",
+      "apkFileName": "SOPA-2.2.1.apk",
+      "apkSizeBytes": 3791040,
+      "license": "Apache-2.0",
+      "versionName": "2.2.1",
+      "iconUrl": "https://raw.githubusercontent.com/djschilling/sopa/master/website/public/images/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/djschilling/sopa/master/website/public/images/classic.webp",
+        "https://raw.githubusercontent.com/djschilling/sopa/master/website/public/images/night.webp",
+        "https://raw.githubusercontent.com/djschilling/sopa/master/website/public/images/transit.webp"
+      ],
+      "appType": "game",
+      "published": true,
+      "status": "published",
+      "tags": [
+        "Logic",
+        "Puzzle",
+        "100 levels",
+        "Daily challenge"
+      ]
     }
   ],
   "display": {
