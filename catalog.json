@@ -2388,7 +2388,13 @@
         "Dungeon crawler",
         "Offline"
       ],
-      "iconUrl": "https://f-droid.org/repo/icons-640/com.shatteredpixel.shatteredpixeldungeon.png"
+      "iconUrl": "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/master/metadata/en-US/images/phoneScreenshots/4.png"
+      ]
     },
     {
       "id": "io.github.choganhq.chogan--game",
