@@ -2307,7 +2307,8 @@
       "license": "GPL-3.0-only",
       "createdAt": "2027-01-01T00:00:00.000Z",
       "updatedAt": "2027-01-01T00:00:00.000Z",
-      "publishedAt": "2027-01-01T00:00:00.000Z"
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "releaseAssetName": "astro-loop-1.5.apk"
     },
     {
       "id": "com.itsfrz.tictactoe--game",
@@ -2354,7 +2355,8 @@
       "license": "MIT",
       "createdAt": "2027-01-01T00:00:00.000Z",
       "updatedAt": "2027-01-01T00:00:00.000Z",
-      "publishedAt": "2027-01-01T00:00:00.000Z"
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "releaseAssetName": "com.itsfrz.tictactoe_5.binary.apk"
     },
     {
       "id": "com.shatteredpixel.shatteredpixeldungeon--game",
