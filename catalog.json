@@ -2421,13 +2421,15 @@
       "screenshots": [
         "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
         "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-        "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-      ]
+        "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/icon.png"
     },
     {
-      "id": "net.alparslandev.baresudoku--game",
-      "listingId": "net.alparslandev.baresudoku--game",
-      "packageId": "net.alparslandev.baresudoku",
+      "id": "com.baresudoku--game",
+      "listingId": "com.baresudoku--game",
+      "packageId": "com.baresudoku",
       "name": "Bare Sudoku",
       "appName": "Bare Sudoku",
       "category": "Puzzle",
@@ -2454,6 +2456,10 @@
         "Logic",
         "Offline",
         "No ads"
+      ],
+      "iconUrl": "https://baresudoku.com/favicon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/android/screenshot.png"
       ]
     },
     {
@@ -2485,6 +2491,13 @@
         "Puzzle",
         "Brain training",
         "Offline"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/sidhant947/Puzzle/main/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sidhant947/Puzzle/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/sidhant947/Puzzle/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/sidhant947/Puzzle/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/sidhant947/Puzzle/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
       ]
     },
     {
@@ -2518,6 +2531,13 @@
         "Minesweeper",
         "Word search",
         "Offline"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/metadata/android/en-US/images/phoneScreenshots/01.png",
+        "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/metadata/android/en-US/images/phoneScreenshots/02.png",
+        "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/metadata/android/en-US/images/phoneScreenshots/03.png",
+        "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/metadata/android/en-US/images/phoneScreenshots/04.png"
       ]
     },
     {
@@ -2549,6 +2569,13 @@
         "Arcade",
         "Physics",
         "Merge puzzle"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mlm-games/plutonic/main/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mlm-games/plutonic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/mlm-games/plutonic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/mlm-games/plutonic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/mlm-games/plutonic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
       ]
     },
     {
@@ -2580,6 +2607,13 @@
         "Roguelike",
         "Board game",
         "Strategy"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mlm-games/cavern-cravers/main/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mlm-games/cavern-cravers/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/mlm-games/cavern-cravers/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/mlm-games/cavern-cravers/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/mlm-games/cavern-cravers/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
       ]
     },
     {
@@ -2615,7 +2649,8 @@
         "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/metadata/en-US/images/phoneScreenshots/1.jpg",
         "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/metadata/en-US/images/phoneScreenshots/2.jpg",
         "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/metadata/en-US/images/phoneScreenshots/3.jpg"
-      ]
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/icon_android.png"
     },
     {
       "id": "com.impostormx.org--game",
@@ -2648,8 +2683,12 @@
         "Offline"
       ],
       "screenshots": [
-        "https://github.com/user-attachments/assets/f1e78ab6-79df-42ac-9c68-a85320593278"
-      ]
+        "https://raw.githubusercontent.com/retired64/ImpostorMX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/retired64/ImpostorMX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/retired64/ImpostorMX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/retired64/ImpostorMX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/retired64/ImpostorMX/main/fastlane/metadata/android/en-US/images/icon.png"
     },
     {
       "id": "org.broguece.game--game",
@@ -2679,7 +2718,8 @@
       "tags": [
         "Roguelike",
         "Dungeon crawler"
-      ]
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/tyrannotorus/c-brogue-ce-android/main/fastlane/metadata/android/en-US/images/icon.png"
     },
     {
       "id": "de.jepfa.hyle_x--game",
@@ -2714,8 +2754,10 @@
       "screenshots": [
         "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/a.png",
         "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/b.png",
-        "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/c.png"
-      ]
+        "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/c.png",
+        "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/d.png"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/icon.png"
     },
     {
       "id": "com.unciv.app--game",
@@ -2750,7 +2792,8 @@
         "4X",
         "Turn-based",
         "Moddable"
-      ]
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/yairm210/Unciv/master/extraImages/GithubPreviewImage.jpg"
     }
   ],
   "display": {
