@@ -2844,6 +2844,44 @@
         "Puzzle",
         "Creative"
       ]
+    },
+    {
+      "id": "com.serwylo.lexica--game",
+      "listingId": "com.serwylo.lexica--game",
+      "packageId": "com.serwylo.lexica",
+      "name": "Lexica",
+      "appName": "Lexica",
+      "category": "Word Puzzle",
+      "description": "A fast-paced word game: find as many words as possible on a grid of random letters before time runs out.",
+      "developer": "Lexica",
+      "developerWebsite": "https://github.com/lexica/lexica",
+      "githubRepo": "lexica/lexica",
+      "sourceType": "github-release",
+      "releaseTag": "v3.13.1",
+      "releaseAssetName": "com.serwylo.lexica_30018.apk",
+      "releaseAssetVerified": true,
+      "downloadSource": "github_release",
+      "downloadUrl": "https://github.com/lexica/lexica/releases/download/v3.13.1/com.serwylo.lexica_30018.apk",
+      "apkFileName": "Lexica-3.13.1.apk",
+      "apkSizeBytes": 14282556,
+      "license": "GPL-3.0",
+      "versionName": "3.13.1",
+      "iconUrl": "https://raw.githubusercontent.com/lexica/lexica/master/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/lexica/lexica/master/fastlane/metadata/android/en-US/images/phoneScreenshots/01_main_menu_light.png",
+        "https://raw.githubusercontent.com/lexica/lexica/master/fastlane/metadata/android/en-US/images/phoneScreenshots/02_game_light.png",
+        "https://raw.githubusercontent.com/lexica/lexica/master/fastlane/metadata/android/en-US/images/phoneScreenshots/03_missed_words_light.png",
+        "https://raw.githubusercontent.com/lexica/lexica/master/fastlane/metadata/android/en-US/images/phoneScreenshots/06_game_dark.png"
+      ],
+      "appType": "game",
+      "published": true,
+      "status": "published",
+      "tags": [
+        "Word game",
+        "Puzzle",
+        "Timed",
+        "Offline"
+      ]
     }
   ],
   "display": {
