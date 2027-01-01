@@ -2417,6 +2417,11 @@
         "Card games",
         "Puzzle",
         "Offline"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/choganhq/chogan/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
       ]
     },
     {
@@ -2605,6 +2610,11 @@
       "tags": [
         "Platformer",
         "Adventure"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/metadata/en-US/images/phoneScreenshots/1.jpg",
+        "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/metadata/en-US/images/phoneScreenshots/2.jpg",
+        "https://raw.githubusercontent.com/yepgoryo/EggReturnsHome/main/metadata/en-US/images/phoneScreenshots/3.jpg"
       ]
     },
     {
@@ -2636,6 +2646,9 @@
         "Party",
         "Social deduction",
         "Offline"
+      ],
+      "screenshots": [
+        "https://github.com/user-attachments/assets/f1e78ab6-79df-42ac-9c68-a85320593278"
       ]
     },
     {
@@ -2697,6 +2710,11 @@
         "Strategy",
         "Board game",
         "Puzzle"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/a.png",
+        "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/b.png",
+        "https://raw.githubusercontent.com/jenspfahl/HyleX/main/fastlane/metadata/android/en-US/images/phoneScreenshots/c.png"
       ]
     }
   ],
