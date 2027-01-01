@@ -2805,6 +2805,45 @@
         "Moddable"
       ],
       "iconUrl": "https://raw.githubusercontent.com/yairm210/Unciv/master/extraImages/GithubPreviewImage.jpg"
+    },
+    {
+      "id": "com.bithack.principia--game",
+      "listingId": "com.bithack.principia--game",
+      "packageId": "com.bithack.principia",
+      "name": "Principia",
+      "appName": "Principia",
+      "category": "Sandbox",
+      "description": "A physics-based sandbox with electronic circuitry, mechanical contraptions, robots, puzzles and Lua scripting.",
+      "developer": "Principia Community",
+      "developerWebsite": "https://principia-web.se/",
+      "githubRepo": "Bithack/principia",
+      "sourceType": "github-release",
+      "releaseTag": "2026.12.18",
+      "releaseAssetName": "principia_2026.12.18.apk",
+      "releaseAssetVerified": true,
+      "downloadSource": "github_release",
+      "downloadUrl": "https://github.com/Bithack/principia/releases/download/2026.12.18/principia_2026.12.18.apk",
+      "apkFileName": "Principia-2026.12.18.apk",
+      "apkSizeBytes": 28986200,
+      "apkSha256": "82227a89e3cc9b9e60f5b18e8a6a72390c816dcd49f2f29b4803b36a244f7066",
+      "license": "BSD-3-Clause",
+      "versionName": "2026.12.18",
+      "iconUrl": "https://raw.githubusercontent.com/Bithack/principia/master/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Bithack/principia/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
+        "https://raw.githubusercontent.com/Bithack/principia/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
+        "https://raw.githubusercontent.com/Bithack/principia/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg",
+        "https://raw.githubusercontent.com/Bithack/principia/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg"
+      ],
+      "appType": "game",
+      "published": true,
+      "status": "published",
+      "tags": [
+        "Sandbox",
+        "Physics",
+        "Puzzle",
+        "Creative"
+      ]
     }
   ],
   "display": {
