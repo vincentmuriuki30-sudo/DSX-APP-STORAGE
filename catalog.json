@@ -2913,6 +2913,44 @@
         "Number puzzle",
         "Logic"
       ]
+    },
+    {
+      "id": "de.saschahlusiak.freebloks--game",
+      "listingId": "de.saschahlusiak.freebloks--game",
+      "packageId": "de.saschahlusiak.freebloks",
+      "name": "Freebloks",
+      "appName": "Freebloks",
+      "category": "Board Game",
+      "description": "A 3D Android adaptation of Blokus. Place your colored pieces strategically and outmaneuver opponents in local or online play.",
+      "developer": "Sascha Hlusiak",
+      "developerWebsite": "https://github.com/shlusiak/Freebloks-Android",
+      "githubRepo": "shlusiak/Freebloks-Android",
+      "sourceType": "github-release",
+      "releaseTag": "1.8.3",
+      "releaseAssetName": "freebloks-1.8.3.apk",
+      "releaseAssetVerified": true,
+      "downloadSource": "github_release",
+      "downloadUrl": "https://github.com/shlusiak/Freebloks-Android/releases/download/1.8.3/freebloks-1.8.3.apk",
+      "apkFileName": "Freebloks-1.8.3.apk",
+      "apkSizeBytes": 6352787,
+      "apkSha256": "e1efe73b544cecb08a20e2e485cf020a2be854d466cf5309572756662f263c4b",
+      "license": "GPL-2.0",
+      "versionName": "1.8.3",
+      "iconUrl": "https://raw.githubusercontent.com/shlusiak/Freebloks-Android/master/stuff/appicon_big.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/shlusiak/Freebloks-Android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/shot_10.jpg",
+        "https://raw.githubusercontent.com/shlusiak/Freebloks-Android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/shot_20.jpg",
+        "https://raw.githubusercontent.com/shlusiak/Freebloks-Android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/shot_30.jpg",
+        "https://raw.githubusercontent.com/shlusiak/Freebloks-Android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/shot_40.jpg"
+      ],
+      "appType": "game",
+      "published": true,
+      "status": "published",
+      "tags": [
+        "Board game",
+        "Strategy",
+        "Multiplayer"
+      ]
     }
   ],
   "display": {
