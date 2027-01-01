@@ -2385,7 +2385,8 @@
         "Roguelike",
         "Dungeon crawler",
         "Offline"
-      ]
+      ],
+      "iconUrl": "https://f-droid.org/repo/icons-640/com.shatteredpixel.shatteredpixeldungeon.png"
     },
     {
       "id": "io.github.choganhq.chogan--game",
@@ -2457,9 +2458,12 @@
         "Offline",
         "No ads"
       ],
-      "iconUrl": "https://baresudoku.com/favicon.png",
+      "iconUrl": "https://raw.githubusercontent.com/alparslandev/baresudoku/main/fastlane/metadata/android/en-US/images/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/android/screenshot.png"
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
       ]
     },
     {
@@ -2719,7 +2723,12 @@
         "Roguelike",
         "Dungeon crawler"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/tyrannotorus/c-brogue-ce-android/main/fastlane/metadata/android/en-US/images/icon.png"
+      "iconUrl": "https://raw.githubusercontent.com/tyrannotorus/c-brogue-ce-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/tyrannotorus/c-brogue-ce-android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
+        "https://raw.githubusercontent.com/tyrannotorus/c-brogue-ce-android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
+        "https://raw.githubusercontent.com/tyrannotorus/c-brogue-ce-android/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg"
+      ]
     },
     {
       "id": "de.jepfa.hyle_x--game",
