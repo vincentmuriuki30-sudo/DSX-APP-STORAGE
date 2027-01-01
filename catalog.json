@@ -2882,6 +2882,37 @@
         "Timed",
         "Offline"
       ]
+    },
+    {
+      "id": "com.tpcstld.twozerogame--game",
+      "listingId": "com.tpcstld.twozerogame--game",
+      "packageId": "com.tpcstld.twozerogame",
+      "name": "2048",
+      "appName": "2048",
+      "category": "Puzzle",
+      "description": "A classic number-merging puzzle: slide tiles, combine matching numbers and work toward the 2048 tile.",
+      "developer": "tpcstld",
+      "developerWebsite": "https://github.com/tpcstld/2048",
+      "githubRepo": "tpcstld/2048",
+      "sourceType": "github-release",
+      "releaseTag": "1.3.3",
+      "releaseAssetName": "133-release.apk",
+      "releaseAssetVerified": true,
+      "downloadSource": "github_release",
+      "downloadUrl": "https://github.com/tpcstld/2048/releases/download/1.3.3/133-release.apk",
+      "apkFileName": "2048-1.3.3.apk",
+      "apkSizeBytes": 2233942,
+      "license": "MIT",
+      "versionName": "1.3.3",
+      "iconUrl": "https://raw.githubusercontent.com/tpcstld/2048/master/2048/base/src/main/res/drawable-hdpi/logo_2048.png",
+      "appType": "game",
+      "published": true,
+      "status": "published",
+      "tags": [
+        "2048",
+        "Number puzzle",
+        "Logic"
+      ]
     }
   ],
   "display": {
